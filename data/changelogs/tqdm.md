@@ -1,3 +1,11 @@
+## [4.70.0.20261201](https://pypi.org/project/types-tqdm/4.70.0.20261201/) (2026-12-01)
+
+* Correct the display return type ([#16936](https://github.com/python/typeshed/pull/16936))
+
+* Infer the result type of tmap ([#16918](https://github.com/python/typeshed/pull/16918))
+
+* Include timeout in concurrent map stubs ([#16924](https://github.com/python/typeshed/pull/16924))
+
 ## [4.70.0.20261122](https://pypi.org/project/types-tqdm/4.70.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

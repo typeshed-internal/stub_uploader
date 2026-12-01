@@ -1,3 +1,7 @@
+## [2026.11.30.20261201](https://pypi.org/project/types-regex/2026.11.30.20261201/) (2026-12-01)
+
+* Bump to 2026.11.30 ([#16929](https://github.com/python/typeshed/pull/16929))
+
 ## [2026.11.25.20261127](https://pypi.org/project/types-regex/2026.11.25.20261127/) (2026-11-27)
 
 * Bump regex to 2026.11.25 ([#16910](https://github.com/python/typeshed/pull/16910))
