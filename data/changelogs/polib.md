@@ -1,3 +1,7 @@
+## [1.2.0.20261202](https://pypi.org/project/types-polib/1.2.0.20261202/) (2026-12-02)
+
+* Fix `msgctx` -> `msgctxt` in entry constructors ([#16959](https://github.com/python/typeshed/pull/16959))
+
 ## [1.2.0.20261122](https://pypi.org/project/types-polib/1.2.0.20261122/) (2026-11-22)
 
 * Replace `Any` and `IO` ([#16800](https://github.com/python/typeshed/pull/16800))

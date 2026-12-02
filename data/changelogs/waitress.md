@@ -1,3 +1,7 @@
+## [3.0.1.20261202](https://pypi.org/project/types-waitress/3.0.1.20261202/) (2026-12-02)
+
+* Replace FloatInt with proper types ([#16952](https://github.com/python/typeshed/pull/16952))
+
 ## [3.0.1.20261122](https://pypi.org/project/types-waitress/3.0.1.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

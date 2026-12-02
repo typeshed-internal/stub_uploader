@@ -1,3 +1,7 @@
+## [0.9.9.20261202](https://pypi.org/project/types-retry/0.9.9.20261202/) (2026-12-02)
+
+* Replace FloatInt with float | int ([#16949](https://github.com/python/typeshed/pull/16949))
+
 ## [0.9.9.20261122](https://pypi.org/project/types-retry/0.9.9.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

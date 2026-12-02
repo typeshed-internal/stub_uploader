@@ -1,3 +1,7 @@
+## [3.0.13.20261202](https://pypi.org/project/types-kafka-python/3.0.13.20261202/) (2026-12-02)
+
+* Add header and sticky assignor attributes ([#16925](https://github.com/python/typeshed/pull/16925))
+
 ## [3.0.13.20261123](https://pypi.org/project/types-kafka-python/3.0.13.20261123/) (2026-11-23)
 
 * UUID.decode() can return None ([#16892](https://github.com/python/typeshed/pull/16892))

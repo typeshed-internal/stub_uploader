@@ -1,3 +1,7 @@
+## [312.0.0.20261202](https://pypi.org/project/types-pywin32/312.0.0.20261202/) (2026-12-02)
+
+* Correct pipe and device I/O overloads ([#16914](https://github.com/python/typeshed/pull/16914))
+
 ## [312.0.0.20261122](https://pypi.org/project/types-pywin32/312.0.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))
