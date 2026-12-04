@@ -1,3 +1,7 @@
+## [0.8.0.20261204](https://pypi.org/project/types-console-menu/0.8.0.20261204/) (2026-12-04)
+
+* Replace FloatInt with float | int ([#16974](https://github.com/python/typeshed/pull/16974))
+
 ## [0.8.0.20261123](https://pypi.org/project/types-console-menu/0.8.0.20261123/) (2026-11-23)
 
 * format_prompt() returns None when prompt is None ([#16893](https://github.com/python/typeshed/pull/16893))

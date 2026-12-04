@@ -1,3 +1,7 @@
+## [26.9.0.20261204](https://pypi.org/project/types-gevent/26.9.0.20261204/) (2026-12-04)
+
+* Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))
+
 ## [26.9.0.20261128](https://pypi.org/project/types-gevent/26.9.0.20261128/) (2026-11-28)
 
 * Add `__all__` to `gevent.os` ([#16913](https://github.com/python/typeshed/pull/16913))

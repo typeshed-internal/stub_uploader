@@ -1,3 +1,7 @@
+## [2.9.21.20261204](https://pypi.org/project/types-psycopg2/2.9.21.20261204/) (2026-12-04)
+
+* Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))
+
 ## [2.9.21.20261122](https://pypi.org/project/types-psycopg2/2.9.21.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

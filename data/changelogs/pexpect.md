@@ -1,3 +1,7 @@
+## [4.9.0.20261204](https://pypi.org/project/types-pexpect/4.9.0.20261204/) (2026-12-04)
+
+* Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))
+
 ## [4.9.0.20261122](https://pypi.org/project/types-pexpect/4.9.0.20261122/) (2026-11-22)
 
 * Annotate send, sendline, write and writelines consistently ([#16875](https://github.com/python/typeshed/pull/16875))

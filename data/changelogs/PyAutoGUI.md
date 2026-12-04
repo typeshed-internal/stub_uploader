@@ -1,3 +1,7 @@
+## [0.9.3.20261204](https://pypi.org/project/types-PyAutoGUI/0.9.3.20261204/) (2026-12-04)
+
+* Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))
+
 ## [0.9.3.20261122](https://pypi.org/project/types-PyAutoGUI/0.9.3.20261122/) (2026-11-22)
 
 * Replace final `FloatInt` instances ([#16887](https://github.com/python/typeshed/pull/16887))

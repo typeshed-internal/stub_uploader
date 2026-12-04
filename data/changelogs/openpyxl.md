@@ -1,3 +1,9 @@
+## [3.1.5.20261204](https://pypi.org/project/types-openpyxl/3.1.5.20261204/) (2026-12-04)
+
+* Type worksheet cell range operations ([#16979](https://github.com/python/typeshed/pull/16979))
+
+* Type from_excel() return type ([#16978](https://github.com/python/typeshed/pull/16978))
+
 ## [3.1.5.20261122](https://pypi.org/project/types-openpyxl/3.1.5.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

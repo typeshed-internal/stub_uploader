@@ -1,3 +1,7 @@
+## [1.1.0.20261204](https://pypi.org/project/types-simple-websocket/1.1.0.20261204/) (2026-12-04)
+
+* Replace FloatInt with float | int ([#16977](https://github.com/python/typeshed/pull/16977))
+
 ## [1.1.0.20261122](https://pypi.org/project/types-simple-websocket/1.1.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

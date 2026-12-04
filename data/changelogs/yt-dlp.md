@@ -1,3 +1,7 @@
+## [2026.8.19.20261204](https://pypi.org/project/types-yt-dlp/2026.8.19.20261204/) (2026-12-04)
+
+* Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))
+
 ## [2026.8.19.20261123](https://pypi.org/project/types-yt-dlp/2026.8.19.20261123/) (2026-11-23)
 
 * Parsing helpers return None for missing or invalid input ([#16836](https://github.com/python/typeshed/pull/16836))

@@ -1,3 +1,7 @@
+## [4.70.0.20261204](https://pypi.org/project/types-tqdm/4.70.0.20261204/) (2026-12-04)
+
+* Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))
+
 ## [4.70.0.20261201](https://pypi.org/project/types-tqdm/4.70.0.20261201/) (2026-12-01)
 
 * Correct the display return type ([#16936](https://github.com/python/typeshed/pull/16936))
