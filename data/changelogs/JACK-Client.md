@@ -1,3 +1,7 @@
+## [0.5.10.20261205](https://pypi.org/project/types-JACK-Client/0.5.10.20261205/) (2026-12-05)
+
+* Replace FloatInt with proper types ([#16995](https://github.com/python/typeshed/pull/16995))
+
 ## [0.5.10.20261122](https://pypi.org/project/types-JACK-Client/0.5.10.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

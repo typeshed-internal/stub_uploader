@@ -1,3 +1,7 @@
+## [1.4.0.20261205](https://pypi.org/project/types-pika/1.4.0.20261205/) (2026-12-05)
+
+* Replace FloatInt with float | int ([#16989](https://github.com/python/typeshed/pull/16989))
+
 ## [1.4.0.20261204](https://pypi.org/project/types-pika/1.4.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

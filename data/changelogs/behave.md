@@ -1,3 +1,7 @@
+## [1.3.0.20261205](https://pypi.org/project/types-behave/1.3.0.20261205/) (2026-12-05)
+
+* Add step matcher functions ([#16564](https://github.com/python/typeshed/pull/16564))
+
 ## [1.3.0.20261111](https://pypi.org/project/types-behave/1.3.0.20261111/) (2026-11-11)
 
 * Add stubs for `model.Table` and `model.Row` ([#16721](https://github.com/python/typeshed/pull/16721))

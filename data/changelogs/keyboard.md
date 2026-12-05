@@ -1,3 +1,7 @@
+## [0.13.2.20261205](https://pypi.org/project/types-keyboard/0.13.2.20261205/) (2026-12-05)
+
+* Replace FloatInt with proper types ([#17002](https://github.com/python/typeshed/pull/17002))
+
 ## [0.13.2.20261204](https://pypi.org/project/types-keyboard/0.13.2.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

@@ -1,3 +1,7 @@
+## [2.1.13.20261205](https://pypi.org/project/types-Jetson.GPIO/2.1.13.20261205/) (2026-12-05)
+
+* Replace FloatInt with proper types ([#17008](https://github.com/python/typeshed/pull/17008))
+
 ## [2.1.13.20261122](https://pypi.org/project/types-Jetson.GPIO/2.1.13.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

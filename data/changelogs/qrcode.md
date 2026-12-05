@@ -1,3 +1,9 @@
+## [8.2.0.20261205](https://pypi.org/project/types-qrcode/8.2.0.20261205/) (2026-12-05)
+
+* Accept non-terminal writers in print_ascii ([#16999](https://github.com/python/typeshed/pull/16999))
+
+* Replace FloatInt with proper types ([#17000](https://github.com/python/typeshed/pull/17000))
+
 ## [8.2.0.20261204](https://pypi.org/project/types-qrcode/8.2.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))
