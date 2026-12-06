@@ -1,3 +1,7 @@
+## [0.7.20.20261206](https://pypi.org/project/types-pony/0.7.20.20261206/) (2026-12-06)
+
+* Replace FloatInt with proper types ([#17004](https://github.com/python/typeshed/pull/17004))
+
 ## [0.7.20.20261122](https://pypi.org/project/types-pony/0.7.20.20261122/) (2026-11-22)
 
 * Replace final `FloatInt` instances ([#16887](https://github.com/python/typeshed/pull/16887))

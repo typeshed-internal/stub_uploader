@@ -1,3 +1,9 @@
+## [2.0.0.20261206](https://pypi.org/project/types-xlrd/2.0.0.20261206/) (2026-12-06)
+
+* Correct the value types returned by Sheet ([#16997](https://github.com/python/typeshed/pull/16997))
+
+* Replace FloatInt with proper types ([#17001](https://github.com/python/typeshed/pull/17001))
+
 ## [2.0.0.20261122](https://pypi.org/project/types-xlrd/2.0.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

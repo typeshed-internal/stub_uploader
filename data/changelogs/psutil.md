@@ -1,3 +1,7 @@
+## [7.2.2.20261206](https://pypi.org/project/types-psutil/7.2.2.20261206/) (2026-12-06)
+
+* Replace FloatInt in arguments and usage percentages ([#16985](https://github.com/python/typeshed/pull/16985))
+
 ## [7.2.2.20261122](https://pypi.org/project/types-psutil/7.2.2.20261122/) (2026-11-22)
 
 * Replace final `FloatInt` instances ([#16887](https://github.com/python/typeshed/pull/16887))

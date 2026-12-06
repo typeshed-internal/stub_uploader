@@ -1,3 +1,9 @@
+## [3.11.4.20261206](https://pypi.org/project/types-Markdown/3.11.4.20261206/) (2026-12-06)
+
+* Correct attribute list result types ([#17021](https://github.com/python/typeshed/pull/17021))
+
+* Correct the backtick span result type ([#17022](https://github.com/python/typeshed/pull/17022))
+
 ## [3.11.4.20261128](https://pypi.org/project/types-Markdown/3.11.4.20261128/) (2026-11-28)
 
 * Update to ~=3.11.4 ([#16909](https://github.com/python/typeshed/pull/16909))

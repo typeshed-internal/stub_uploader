@@ -1,3 +1,7 @@
+## [2.9.21.20261206](https://pypi.org/project/types-psycopg2/2.9.21.20261206/) (2026-12-06)
+
+* Replace Incomplete with precise types in _psycopg ([#17012](https://github.com/python/typeshed/pull/17012))
+
 ## [2.9.21.20261205](https://pypi.org/project/types-psycopg2/2.9.21.20261205/) (2026-12-05)
 
 * Replace FloatInt with float | int ([#16988](https://github.com/python/typeshed/pull/16988))

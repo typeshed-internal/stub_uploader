@@ -1,3 +1,7 @@
+## [0.10.0.20261206](https://pypi.org/project/types-tabulate/0.10.0.20261206/) (2026-12-06)
+
+* Accept DataFrame-like objects in tabulate() ([#16946](https://github.com/python/typeshed/pull/16946))
+
 ## [0.10.0.20261006](https://pypi.org/project/types-tabulate/0.10.0.20261006/) (2026-10-06)
 
 * Enable Ruff rule RUF036 ([#16477](https://github.com/python/typeshed/pull/16477))

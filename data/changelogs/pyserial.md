@@ -1,3 +1,7 @@
+## [3.5.0.20261206](https://pypi.org/project/types-pyserial/3.5.0.20261206/) (2026-12-06)
+
+* Replace FloatInt with proper types ([#17025](https://github.com/python/typeshed/pull/17025))
+
 ## [3.5.0.20261204](https://pypi.org/project/types-pyserial/3.5.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

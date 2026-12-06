@@ -1,3 +1,7 @@
+## [0.13.0.20261206](https://pypi.org/project/types-pyogrio/0.13.0.20261206/) (2026-12-06)
+
+* Replace FloatInt with proper types ([#17010](https://github.com/python/typeshed/pull/17010))
+
 ## [0.13.0.20261122](https://pypi.org/project/types-pyogrio/0.13.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

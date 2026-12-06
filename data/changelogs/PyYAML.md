@@ -1,3 +1,7 @@
+## [6.0.12.20261206](https://pypi.org/project/types-PyYAML/6.0.12.20261206/) (2026-12-06)
+
+* Type the events and stream-dependent result of emit ([#17009](https://github.com/python/typeshed/pull/17009))
+
 ## [6.0.12.20261122](https://pypi.org/project/types-PyYAML/6.0.12.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

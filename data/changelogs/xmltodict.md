@@ -1,3 +1,7 @@
+## [1.0.1.20261206](https://pypi.org/project/types-xmltodict/1.0.1.20261206/) (2026-12-06)
+
+* Fix regression in postprocessor ([#16616](https://github.com/python/typeshed/pull/16616))
+
 ## 1.0.1.20260518 (2026-05-18)
 
 Upgrade black to 26.5.0 ([#15801](https://github.com/python/typeshed/pull/15801))
