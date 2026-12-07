@@ -1,3 +1,26 @@
+## [2026.12.6.20261207](https://pypi.org/project/types-regex/2026.12.6.20261207/) (2026-12-07)
+
+* Bump regex to 2026.12.6 ([#16967](https://github.com/python/typeshed/pull/16967))
+
+    Release: https://pypi.org/pypi/regex/2026.12.6 \
+    Homepage: https://github.com/mrabarnett/mrab-regex \
+    Repository: https://github.com/mrabarnett/mrab-regex \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/regex \
+    Diff: https://github.com/mrabarnett/mrab-regex/compare/2026.11.30...2026.12.6
+
+    Stubsabot analysis of the diff between the two releases:
+     - 0 public Python files have been added.
+     - 0 files included in typeshed's stubs have been deleted.
+     - 2 files included in typeshed's stubs have been modified or renamed: `regex/_main.py`, `regex/_regex_core.py`.
+     - Total lines of Python code added: 91.
+     - Total lines of Python code deleted: 10.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [2026.11.30.20261201](https://pypi.org/project/types-regex/2026.11.30.20261201/) (2026-12-01)
 
 * Bump to 2026.11.30 ([#16929](https://github.com/python/typeshed/pull/16929))
