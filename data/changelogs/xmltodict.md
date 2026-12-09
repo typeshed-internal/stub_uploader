@@ -1,3 +1,26 @@
+## [1.1.1.20261209](https://pypi.org/project/types-xmltodict/1.1.1.20261209/) (2026-12-09)
+
+* Bump xmltodict to ~=1.1.1 ([#17077](https://github.com/python/typeshed/pull/17077))
+
+    Release: https://pypi.org/pypi/xmltodict/1.1.1 \
+    Homepage: https://github.com/martinblech/xmltodict \
+    Repository: https://github.com/martinblech/xmltodict \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/xmltodict \
+    Diff: https://github.com/martinblech/xmltodict/compare/v1.0.6...v1.1.1
+
+    Stubsabot analysis of the diff between the two releases:
+     - 0 public Python files have been added.
+     - 0 files included in typeshed's stubs have been deleted.
+     - 1 file included in typeshed's stubs has been modified or renamed: `xmltodict.py`.
+     - Total lines of Python code added: 45.
+     - Total lines of Python code deleted: 15.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [1.0.1.20261206](https://pypi.org/project/types-xmltodict/1.0.1.20261206/) (2026-12-06)
 
 * Fix regression in postprocessor ([#16616](https://github.com/python/typeshed/pull/16616))
