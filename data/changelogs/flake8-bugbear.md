@@ -1,3 +1,27 @@
+## [26.12.10.20261211](https://pypi.org/project/types-flake8-bugbear/26.12.10.20261211/) (2026-12-11)
+
+* Bump flake8-bugbear to 26.12.10 ([#16750](https://github.com/python/typeshed/pull/16750))
+
+    Release: https://pypi.org/pypi/flake8-bugbear/26.12.10 \
+    Homepage: https://github.com/PyCQA/flake8-bugbear \
+    Repository: https://github.com/PyCQA/flake8-bugbear \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/flake8-bugbear \
+    Changelog: https://github.com/PyCQA/flake8-bugbear#change-log \
+    Diff: https://github.com/PyCQA/flake8-bugbear/compare/26.11.22...26.12.10
+
+    Stubsabot analysis of the diff between the two releases:
+     - 17 public Python files have been added.
+     - 0 files included in typeshed's stubs have been deleted.
+     - 1 file included in typeshed's stubs has been modified or renamed: `bugbear.py`.
+     - Total lines of Python code added: 1140.
+     - Total lines of Python code deleted: 104.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [26.11.22.20261201](https://pypi.org/project/types-flake8-bugbear/26.11.22.20261201/) (2026-12-01)
 
 * Update to 26.11.22 ([#16904](https://github.com/python/typeshed/pull/16904))
