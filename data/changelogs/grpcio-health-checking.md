@@ -1,3 +1,23 @@
+## [1.86.0.20261212](https://pypi.org/project/types-grpcio-health-checking/1.86.0.20261212/) (2026-12-12)
+
+* Bump grpcio-health-checking to 1.86.* ([#16927](https://github.com/python/typeshed/pull/16927))
+
+    Release: https://pypi.org/pypi/grpcio-health-checking/1.86.0 \
+    Homepage: https://grpc.io \
+    Repository: https://github.com/grpc/grpc \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/grpcio-health-checking \
+    Diff: https://github.com/grpc/grpc/compare/v1.85.4...v1.86.0
+
+    Stubsabot analysis of the diff between the two releases:
+     - Total lines of Python code added: 2773.
+     - Total lines of Python code deleted: 855.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [1.85.0.20261126](https://pypi.org/project/types-grpcio-health-checking/1.85.0.20261126/) (2026-11-26)
 
 * Added missing methods of HealthStub ([#16903](https://github.com/python/typeshed/pull/16903))
