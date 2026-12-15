@@ -1,3 +1,11 @@
+## [4.70.0.20261215](https://pypi.org/project/types-tqdm/4.70.0.20261215/) (2026-12-15)
+
+* Allow binary streams in tqdm write stubs ([#16953](https://github.com/python/typeshed/pull/16953))
+
+* Include None in tqdm worker submission results ([#16951](https://github.com/python/typeshed/pull/16951))
+
+* Include None in tqdm write-error wrapper return type ([#16943](https://github.com/python/typeshed/pull/16943))
+
 ## [4.70.0.20261204](https://pypi.org/project/types-tqdm/4.70.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

@@ -1,3 +1,7 @@
+## [6.0.12.20261215](https://pypi.org/project/types-PyYAML/6.0.12.20261215/) (2026-12-15)
+
+* Account for optional alias decisions ([#17046](https://github.com/python/typeshed/pull/17046))
+
 ## [6.0.12.20261206](https://pypi.org/project/types-PyYAML/6.0.12.20261206/) (2026-12-06)
 
 * Type the events and stream-dependent result of emit ([#17009](https://github.com/python/typeshed/pull/17009))

@@ -1,3 +1,9 @@
+## [2.9.0.20261215](https://pypi.org/project/types-python-dateutil/2.9.0.20261215/) (2026-12-15)
+
+* Accept boolean variables for fuzzy_with_tokens ([#16983](https://github.com/python/typeshed/pull/16983))
+
+* Correct recurrence indexing and count types ([#16758](https://github.com/python/typeshed/pull/16758))
+
 ## [2.9.0.20261122](https://pypi.org/project/types-python-dateutil/2.9.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

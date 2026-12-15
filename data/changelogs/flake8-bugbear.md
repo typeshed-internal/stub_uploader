@@ -1,3 +1,7 @@
+## [26.12.14.20261215](https://pypi.org/project/types-flake8-bugbear/26.12.14.20261215/) (2026-12-15)
+
+* Update to 26.12.14 ([#17155](https://github.com/python/typeshed/pull/17155))
+
 ## [26.12.10.20261211](https://pypi.org/project/types-flake8-bugbear/26.12.10.20261211/) (2026-12-11)
 
 * Bump flake8-bugbear to 26.12.10 ([#16750](https://github.com/python/typeshed/pull/16750))

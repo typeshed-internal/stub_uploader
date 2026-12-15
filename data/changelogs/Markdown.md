@@ -1,3 +1,9 @@
+## [3.11.4.20261215](https://pypi.org/project/types-Markdown/3.11.4.20261215/) (2026-12-15)
+
+* Correct parseBoolValue input and return types ([#16495](https://github.com/python/typeshed/pull/16495))
+
+* Accept read-only extension configurations ([#16488](https://github.com/python/typeshed/pull/16488))
+
 ## [3.11.4.20261206](https://pypi.org/project/types-Markdown/3.11.4.20261206/) (2026-12-06)
 
 * Correct attribute list result types ([#17021](https://github.com/python/typeshed/pull/17021))

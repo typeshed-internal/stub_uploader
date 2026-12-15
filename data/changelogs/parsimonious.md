@@ -1,3 +1,7 @@
+## [0.11.0.20261215](https://pypi.org/project/types-parsimonious/0.11.0.20261215/) (2026-12-15)
+
+* ParseError.line() can return None ([#16868](https://github.com/python/typeshed/pull/16868))
+
 ## [0.11.0.20261122](https://pypi.org/project/types-parsimonious/0.11.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

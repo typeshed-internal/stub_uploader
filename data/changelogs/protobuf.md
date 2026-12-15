@@ -1,3 +1,7 @@
+## [7.35.1.20261215](https://pypi.org/project/types-protobuf/7.35.1.20261215/) (2026-12-15)
+
+* proto.parse_length_prefixed can return None ([#16879](https://github.com/python/typeshed/pull/16879))
+
 ## [7.35.1.20261122](https://pypi.org/project/types-protobuf/7.35.1.20261122/) (2026-11-22)
 
 * Remove `google.protobuf.Message.__new__` ([#16606](https://github.com/python/typeshed/pull/16606))

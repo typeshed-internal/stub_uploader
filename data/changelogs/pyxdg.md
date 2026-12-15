@@ -1,3 +1,11 @@
+## [0.28.0.20261215](https://pypi.org/project/types-pyxdg/0.28.0.20261215/) (2026-12-15)
+
+* Menu and icon lookups can return None ([#16881](https://github.com/python/typeshed/pull/16881))
+
+    Menu.getMenu(), Menu.getMenuEntry(), getIconPath() and getIconData()
+    return None when nothing matches. getMenuEntry() compares its argument
+    with MenuEntry.DesktopFileID, so the parameter is str, not int.
+
 ## [0.28.0.20261122](https://pypi.org/project/types-pyxdg/0.28.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

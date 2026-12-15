@@ -1,3 +1,10 @@
+## [0.23.1.20261215](https://pypi.org/project/types-docutils/0.23.1.20261215/) (2026-12-15)
+
+* Reporter.debug() can return None ([#16882](https://github.com/python/typeshed/pull/16882))
+
+    Reporter.debug() returns the system message only when debug_flag is
+    set, and None otherwise.
+
 ## [0.23.1.20261212](https://pypi.org/project/types-docutils/0.23.1.20261212/) (2026-12-12)
 
 * Bump docutils to 0.23.1 ([#16941](https://github.com/python/typeshed/pull/16941))

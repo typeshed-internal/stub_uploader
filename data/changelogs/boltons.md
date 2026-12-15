@@ -1,3 +1,19 @@
+## [26.1.0.20261215](https://pypi.org/project/types-boltons/26.1.0.20261215/) (2026-12-15)
+
+* Accept arbitrary inputs in issubclass ([#17047](https://github.com/python/typeshed/pull/17047))
+
+* Correct boltons IndexedSet iter_slice bounds and item type ([#16971](https://github.com/python/typeshed/pull/16971))
+
+* Preserve the selected option type in boltons ceil and floor ([#16970](https://github.com/python/typeshed/pull/16970))
+
+* Distinguish indexing and slicing for boltons Bits ([#16969](https://github.com/python/typeshed/pull/16969))
+
+* Correct fractional return types in boltons.timeutils ([#16956](https://github.com/python/typeshed/pull/16956))
+
+* Accept bool values for boltons slugify ascii flag ([#16955](https://github.com/python/typeshed/pull/16955))
+
+* Correct the return type of boltons.strutils.gzip_bytes ([#16954](https://github.com/python/typeshed/pull/16954))
+
 ## [26.1.0.20261204](https://pypi.org/project/types-boltons/26.1.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

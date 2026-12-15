@@ -1,3 +1,7 @@
+## [312.0.0.20261215](https://pypi.org/project/types-pywin32/312.0.0.20261215/) (2026-12-15)
+
+* Add pywin32 private c-extension modules that pywin32 itself needs ([#17177](https://github.com/python/typeshed/pull/17177))
+
 ## [312.0.0.20261202](https://pypi.org/project/types-pywin32/312.0.0.20261202/) (2026-12-02)
 
 * Correct pipe and device I/O overloads ([#16914](https://github.com/python/typeshed/pull/16914))
