@@ -1,3 +1,9 @@
+## [3.4.0.20261216](https://pypi.org/project/types-python-crontab/3.4.0.20261216/) (2026-12-16)
+
+* Fix return types of CronItem time slice properties ([#16492](https://github.com/python/typeshed/pull/16492))
+
+* UserSpool.get_owner() can return None ([#16869](https://github.com/python/typeshed/pull/16869))
+
 ## [3.4.0.20260901](https://pypi.org/project/types-python-crontab/3.4.0.20260901/) (2026-09-01)
 
 * Update to 3.4.* ([#16321](https://github.com/python/typeshed/pull/16321))

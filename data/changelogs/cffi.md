@@ -1,3 +1,7 @@
+## [2.1.0.20261216](https://pypi.org/project/types-cffi/2.1.0.20261216/) (2026-12-16)
+
+* Replace FloatInt with proper types ([#17139](https://github.com/python/typeshed/pull/17139))
+
 ## [2.1.0.20261122](https://pypi.org/project/types-cffi/2.1.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

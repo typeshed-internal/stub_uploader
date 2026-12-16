@@ -1,3 +1,7 @@
+## [0.4.15.20261216](https://pypi.org/project/types-colorama/0.4.15.20261216/) (2026-12-16)
+
+* Match colorama_text parameters to init ([#17149](https://github.com/python/typeshed/pull/17149))
+
 ## 0.4.15.20260508 (2026-05-08)
 
 Import some items from typing instead of typing_extensions ([#15711](https://github.com/python/typeshed/pull/15711))

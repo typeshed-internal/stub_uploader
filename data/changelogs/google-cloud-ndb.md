@@ -1,3 +1,11 @@
+## [2.6.0.20261216](https://pypi.org/project/types-google-cloud-ndb/2.6.0.20261216/) (2026-12-16)
+
+* Bump google-cloud-ndb to 2.6.* ([#15713](https://github.com/python/typeshed/pull/15713))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
+* from_environment() can return None ([#16876](https://github.com/python/typeshed/pull/16876))
+
 ## [2.4.0.20261122](https://pypi.org/project/types-google-cloud-ndb/2.4.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

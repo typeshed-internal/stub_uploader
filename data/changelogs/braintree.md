@@ -1,3 +1,7 @@
+## [4.47.0.20261216](https://pypi.org/project/types-braintree/4.47.0.20261216/) (2026-12-16)
+
+* VisaCheckoutCard.expiration_date can return None ([#16867](https://github.com/python/typeshed/pull/16867))
+
 ## [4.47.0.20260928](https://pypi.org/project/types-braintree/4.47.0.20260928/) (2026-09-28)
 
 * Bump braintree to 4.47.* ([#16405](https://github.com/python/typeshed/pull/16405))

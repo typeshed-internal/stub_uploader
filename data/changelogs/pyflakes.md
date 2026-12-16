@@ -1,3 +1,9 @@
+## [4.0.0.20261216](https://pypi.org/project/types-pyflakes/4.0.0.20261216/) (2026-12-16)
+
+* Bump pyflakes to 4.0.* ([#16432](https://github.com/python/typeshed/pull/16432))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [3.4.0.20261117](https://pypi.org/project/types-pyflakes/3.4.0.20261117/) (2026-11-17)
 
 * getCommonAncestor can return None ([#16833](https://github.com/python/typeshed/pull/16833))

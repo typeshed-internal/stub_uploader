@@ -1,3 +1,7 @@
+## [7.0.0.20261216](https://pypi.org/project/types-croniter/7.0.0.20261216/) (2026-12-16)
+
+* Update stubs for 7.0.0 ([#17061](https://github.com/python/typeshed/pull/17061))
+
 ## [6.2.4.20261122](https://pypi.org/project/types-croniter/6.2.4.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

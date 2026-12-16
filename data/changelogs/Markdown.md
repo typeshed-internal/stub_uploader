@@ -1,3 +1,9 @@
+## [3.11.4.20261216](https://pypi.org/project/types-Markdown/3.11.4.20261216/) (2026-12-16)
+
+* Allow missing titles in Markdown.references ([#17151](https://github.com/python/typeshed/pull/17151))
+
+* Replace FloatInt with proper types ([#17138](https://github.com/python/typeshed/pull/17138))
+
 ## [3.11.4.20261215](https://pypi.org/project/types-Markdown/3.11.4.20261215/) (2026-12-15)
 
 * Correct parseBoolValue input and return types ([#16495](https://github.com/python/typeshed/pull/16495))

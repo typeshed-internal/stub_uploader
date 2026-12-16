@@ -1,3 +1,7 @@
+## [7.2.2.20261216](https://pypi.org/project/types-psutil/7.2.2.20261216/) (2026-12-16)
+
+* Fix type of suser.pid ([#17124](https://github.com/python/typeshed/pull/17124))
+
 ## [7.2.2.20261206](https://pypi.org/project/types-psutil/7.2.2.20261206/) (2026-12-06)
 
 * Replace FloatInt in arguments and usage percentages ([#16985](https://github.com/python/typeshed/pull/16985))

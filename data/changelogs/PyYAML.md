@@ -1,3 +1,9 @@
+## [6.0.12.20261216](https://pypi.org/project/types-PyYAML/6.0.12.20261216/) (2026-12-16)
+
+* Replace FloatInt with proper types ([#17190](https://github.com/python/typeshed/pull/17190))
+
+* Type the pure Python scanner token API ([#17014](https://github.com/python/typeshed/pull/17014))
+
 ## [6.0.12.20261215](https://pypi.org/project/types-PyYAML/6.0.12.20261215/) (2026-12-15)
 
 * Account for optional alias decisions ([#17046](https://github.com/python/typeshed/pull/17046))

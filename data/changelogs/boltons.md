@@ -1,3 +1,27 @@
+## [26.2.0.20261216](https://pypi.org/project/types-boltons/26.2.0.20261216/) (2026-12-16)
+
+* Bump boltons to 26.2.* ([#16362](https://github.com/python/typeshed/pull/16362))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
+* Accept supported step and stop types in boltons.daterange ([#16957](https://github.com/python/typeshed/pull/16957))
+
+    Co-authored-by: Lushiyao5 <321342421+Lushiyao5@users.noreply.github.com>
+
+* Infer boltons describe results from the requested format ([#16968](https://github.com/python/typeshed/pull/16968))
+
+    Co-authored-by: Lushiyao5 <321342421+Lushiyao5@users.noreply.github.com>
+
+* Accept histogram count pairs in boltons formatting stub ([#16958](https://github.com/python/typeshed/pull/16958))
+
+* Accept mapping and pair inputs in MultiReplace ([#17034](https://github.com/python/typeshed/pull/17034))
+
+* Type OrderedMultiDict sorting callbacks ([#17052](https://github.com/python/typeshed/pull/17052))
+
+* Preserve OrderedMultiDict pop defaults ([#17051](https://github.com/python/typeshed/pull/17051))
+
+* Preserve pairwise element and end types ([#17059](https://github.com/python/typeshed/pull/17059))
+
 ## [26.1.0.20261215](https://pypi.org/project/types-boltons/26.1.0.20261215/) (2026-12-15)
 
 * Accept arbitrary inputs in issubclass ([#17047](https://github.com/python/typeshed/pull/17047))

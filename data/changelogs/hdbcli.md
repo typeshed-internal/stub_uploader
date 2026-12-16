@@ -1,3 +1,17 @@
+## [2.31.0.20261216](https://pypi.org/project/types-hdbcli/2.31.0.20261216/) (2026-12-16)
+
+* Bump hdbcli to 2.31.* ([#17183](https://github.com/python/typeshed/pull/17183))
+
+    Release: https://pypi.org/pypi/hdbcli/2.31.22 \
+    Homepage: https://www.sap.com/ \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/hdbcli
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [2.30.0.20261122](https://pypi.org/project/types-hdbcli/2.30.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

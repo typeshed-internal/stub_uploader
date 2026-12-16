@@ -1,3 +1,7 @@
+## [1.1.1.20261216](https://pypi.org/project/types-xmltodict/1.1.1.20261216/) (2026-12-16)
+
+* Fix xmltodict force_list and force_cdata callback types ([#17108](https://github.com/python/typeshed/pull/17108))
+
 ## [1.1.1.20261209](https://pypi.org/project/types-xmltodict/1.1.1.20261209/) (2026-12-09)
 
 * Bump xmltodict to ~=1.1.1 ([#17077](https://github.com/python/typeshed/pull/17077))

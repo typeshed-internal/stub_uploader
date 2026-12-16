@@ -1,3 +1,7 @@
+## [0.32.1.20261216](https://pypi.org/project/types-httplib2/0.32.1.20261216/) (2026-12-16)
+
+* Replace FloatInt with proper types ([#17040](https://github.com/python/typeshed/pull/17040))
+
 ## [0.32.1.20261204](https://pypi.org/project/types-httplib2/0.32.1.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

@@ -1,3 +1,7 @@
+## [1.11.0.20261216](https://pypi.org/project/types-pyperclip/1.11.0.20261216/) (2026-12-16)
+
+* Accept numeric inputs in clipboard copy functions ([#17111](https://github.com/python/typeshed/pull/17111))
+
 ## 1.11.0.20260508 (2026-05-08)
 
 Import some items from typing instead of typing_extensions ([#15711](https://github.com/python/typeshed/pull/15711))

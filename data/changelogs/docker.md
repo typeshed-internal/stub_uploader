@@ -1,3 +1,11 @@
+## [7.2.0.20261216](https://pypi.org/project/types-docker/7.2.0.20261216/) (2026-12-16)
+
+* Replace FloatInt with float | int ([#17189](https://github.com/python/typeshed/pull/17189))
+
+* Context.TLSConfig can return None ([#16871](https://github.com/python/typeshed/pull/16871))
+
+    Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+
 ## [7.2.0.20261204](https://pypi.org/project/types-docker/7.2.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

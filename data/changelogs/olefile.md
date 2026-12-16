@@ -1,3 +1,7 @@
+## [0.47.0.20261216](https://pypi.org/project/types-olefile/0.47.0.20261216/) (2026-12-16)
+
+* Accept path-like objects for OLE files ([#17084](https://github.com/python/typeshed/pull/17084))
+
 ## 0.47.0.20260508 (2026-05-08)
 
 Import some items from typing instead of typing_extensions ([#15711](https://github.com/python/typeshed/pull/15711))

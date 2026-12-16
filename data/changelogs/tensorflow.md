@@ -1,3 +1,9 @@
+## [2.21.0.20261216](https://pypi.org/project/types-tensorflow/2.21.0.20261216/) (2026-12-16)
+
+* Bump tensorflow to ~=2.21.0 ([#13623](https://github.com/python/typeshed/pull/13623))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [2.18.0.20261204](https://pypi.org/project/types-tensorflow/2.18.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

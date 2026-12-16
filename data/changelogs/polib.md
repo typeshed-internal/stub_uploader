@@ -1,3 +1,12 @@
+## [1.2.0.20261216](https://pypi.org/project/types-polib/1.2.0.20261216/) (2026-12-16)
+
+* Add missing keyword arguments to POFile and MOFile constructors ([#17086](https://github.com/python/typeshed/pull/17086))
+
+    `_BaseFile.__init__` reads `wrapwidth`, `encoding` and
+    `check_for_duplicates` from its keyword arguments, and `MOFile.__init__`
+    forwards them to it. These were dropped when the `**kwargs` annotation
+    was replaced with explicit parameters.
+
 ## [1.2.0.20261202](https://pypi.org/project/types-polib/1.2.0.20261202/) (2026-12-02)
 
 * Fix `msgctx` -> `msgctxt` in entry constructors ([#16959](https://github.com/python/typeshed/pull/16959))

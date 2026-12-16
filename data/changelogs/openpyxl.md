@@ -1,3 +1,11 @@
+## [3.1.5.20261216](https://pypi.org/project/types-openpyxl/3.1.5.20261216/) (2026-12-16)
+
+* Type formula token lists ([#17018](https://github.com/python/typeshed/pull/17018))
+
+* Type ISO 8601 date conversions ([#17044](https://github.com/python/typeshed/pull/17044))
+
+* Accept column-keyed dictionaries in Worksheet.append ([#16998](https://github.com/python/typeshed/pull/16998))
+
 ## [3.1.5.20261204](https://pypi.org/project/types-openpyxl/3.1.5.20261204/) (2026-12-04)
 
 * Type worksheet cell range operations ([#16979](https://github.com/python/typeshed/pull/16979))

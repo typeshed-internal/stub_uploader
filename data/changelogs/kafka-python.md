@@ -1,3 +1,7 @@
+## [3.0.13.20261216](https://pypi.org/project/types-kafka-python/3.0.13.20261216/) (2026-12-16)
+
+* Type subscription pause and offset reset queries ([#17019](https://github.com/python/typeshed/pull/17019))
+
 ## [3.0.13.20261204](https://pypi.org/project/types-kafka-python/3.0.13.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

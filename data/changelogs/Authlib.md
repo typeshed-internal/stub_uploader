@@ -1,3 +1,9 @@
+## [1.9.11.20261216](https://pypi.org/project/types-Authlib/1.9.11.20261216/) (2026-12-16)
+
+* Update to 1.9.11 ([#17156](https://github.com/python/typeshed/pull/17156))
+
+    Co-authored-by: Ayham970 <173636158+Ayham970@users.noreply.github.com>
+
 ## [1.9.10.20261123](https://pypi.org/project/types-Authlib/1.9.10.20261123/) (2026-11-23)
 
 * Set version to 1.9.10 ([#16894](https://github.com/python/typeshed/pull/16894))

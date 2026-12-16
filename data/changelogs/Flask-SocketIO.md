@@ -1,3 +1,7 @@
+## [5.7.0.20261216](https://pypi.org/project/types-Flask-SocketIO/5.7.0.20261216/) (2026-12-16)
+
+* Replace FloatInt with float | int ([#17137](https://github.com/python/typeshed/pull/17137))
+
 ## [5.7.0.20261122](https://pypi.org/project/types-Flask-SocketIO/5.7.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

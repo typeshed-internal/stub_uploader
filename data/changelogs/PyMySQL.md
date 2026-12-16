@@ -1,3 +1,13 @@
+## [1.2.4.20261216](https://pypi.org/project/types-PyMySQL/1.2.4.20261216/) (2026-12-16)
+
+* Accept bytearray and date fallbacks in temporal converters ([#16896](https://github.com/python/typeshed/pull/16896))
+
+    Updated type hints for convert_datetime, convert_timedelta, convert_time, and convert_date functions to include bytearray.
+
+* Annotate connection version accessors ([#17017](https://github.com/python/typeshed/pull/17017))
+
+* Replace FloatInt with float | int ([#17129](https://github.com/python/typeshed/pull/17129))
+
 ## [1.2.4.20261204](https://pypi.org/project/types-PyMySQL/1.2.4.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

@@ -1,3 +1,11 @@
+## [2.9.0.20261216](https://pypi.org/project/types-python-dateutil/2.9.0.20261216/) (2026-12-16)
+
+* tzrange.transitions() can return None ([#16870](https://github.com/python/typeshed/pull/16870))
+
+* Accept nullable tzinfos callback arguments ([#17126](https://github.com/python/typeshed/pull/17126))
+
+* Correct tzstr.instance signature ([#17127](https://github.com/python/typeshed/pull/17127))
+
 ## [2.9.0.20261215](https://pypi.org/project/types-python-dateutil/2.9.0.20261215/) (2026-12-15)
 
 * Accept boolean variables for fuzzy_with_tokens ([#16983](https://github.com/python/typeshed/pull/16983))

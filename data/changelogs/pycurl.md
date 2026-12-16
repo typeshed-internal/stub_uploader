@@ -1,3 +1,26 @@
+## [7.49.1.20261216](https://pypi.org/project/types-pycurl/7.49.1.20261216/) (2026-12-16)
+
+* Bump pycurl to 7.49.1 ([#17140](https://github.com/python/typeshed/pull/17140))
+
+    Release: https://pypi.org/pypi/pycurl/7.49.1 \
+    Homepage: https://pycurl.github.io/ \
+    Repository: https://github.com/pycurl/pycurl \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/pycurl \
+    Changelog: https://github.com/pycurl/pycurl/blob/master/ChangeLog \
+    Diff: https://github.com/pycurl/pycurl/compare/v7.49.0...v7.49.1
+
+    Stubsabot analysis of the diff between the two releases:
+     - Total lines of Python code added: 610.
+     - Total lines of Python code deleted: 3.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
+* Replace FloatInt with float | int ([#17134](https://github.com/python/typeshed/pull/17134))
+
 ## [7.49.0.20261122](https://pypi.org/project/types-pycurl/7.49.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

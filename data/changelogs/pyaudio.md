@@ -1,3 +1,7 @@
+## [0.2.16.20261216](https://pypi.org/project/types-pyaudio/0.2.16.20261216/) (2026-12-16)
+
+* Replace FloatInt with float ([#17133](https://github.com/python/typeshed/pull/17133))
+
 ## [0.2.16.20261122](https://pypi.org/project/types-pyaudio/0.2.16.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

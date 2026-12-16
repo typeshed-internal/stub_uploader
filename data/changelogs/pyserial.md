@@ -1,3 +1,7 @@
+## [3.5.0.20261216](https://pypi.org/project/types-pyserial/3.5.0.20261216/) (2026-12-16)
+
+* Correct list_ports.grep regexp type ([#17128](https://github.com/python/typeshed/pull/17128))
+
 ## [3.5.0.20261206](https://pypi.org/project/types-pyserial/3.5.0.20261206/) (2026-12-06)
 
 * Replace FloatInt with proper types ([#17025](https://github.com/python/typeshed/pull/17025))

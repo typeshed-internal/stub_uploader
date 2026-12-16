@@ -1,3 +1,7 @@
+## [4.3.0.20261216](https://pypi.org/project/types-simplejson/4.3.0.20261216/) (2026-12-16)
+
+* Accept binary readers and write-only text streams ([#17163](https://github.com/python/typeshed/pull/17163))
+
 ## [4.3.0.20261112](https://pypi.org/project/types-simplejson/4.3.0.20261112/) (2026-11-12)
 
 * Bump to 4.3.* ([#16762](https://github.com/python/typeshed/pull/16762))

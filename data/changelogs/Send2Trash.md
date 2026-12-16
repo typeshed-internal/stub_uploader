@@ -1,3 +1,7 @@
+## [2.2.0.20261216](https://pypi.org/project/types-Send2Trash/2.2.0.20261216/) (2026-12-16)
+
+* Accept iterables of paths ([#17162](https://github.com/python/typeshed/pull/17162))
+
 ## [2.2.0.20261114](https://pypi.org/project/types-Send2Trash/2.2.0.20261114/) (2026-11-14)
 
 * Bump Send2Trash to 2.2.* ([#16783](https://github.com/python/typeshed/pull/16783))

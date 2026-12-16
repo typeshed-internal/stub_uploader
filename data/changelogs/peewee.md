@@ -1,3 +1,7 @@
+## [4.5.3.20261216](https://pypi.org/project/types-peewee/4.5.3.20261216/) (2026-12-16)
+
+* Replace FloatInt with float ([#17132](https://github.com/python/typeshed/pull/17132))
+
 ## [4.5.3.20261126](https://pypi.org/project/types-peewee/4.5.3.20261126/) (2026-11-26)
 
 * Annotate ColumnBase.__invert__ ([#16650](https://github.com/python/typeshed/pull/16650))

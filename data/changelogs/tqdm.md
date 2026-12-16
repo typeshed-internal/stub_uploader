@@ -1,3 +1,13 @@
+## [4.70.0.20261216](https://pypi.org/project/types-tqdm/4.70.0.20261216/) (2026-12-16)
+
+* Update stubs for 4.70.2 ([#17187](https://github.com/python/typeshed/pull/17187))
+
+    tqdm 4.70.2 turned several keyword arguments read from **kwargs into real parameters, which broke stubtest.
+
+* Accept callable progress factories in tqdm.dask ([#16939](https://github.com/python/typeshed/pull/16939))
+
+    Co-authored-by: Lushiyao5 <321342421+Lushiyao5@users.noreply.github.com>
+
 ## [4.70.0.20261215](https://pypi.org/project/types-tqdm/4.70.0.20261215/) (2026-12-15)
 
 * Allow binary streams in tqdm write stubs ([#16953](https://github.com/python/typeshed/pull/16953))

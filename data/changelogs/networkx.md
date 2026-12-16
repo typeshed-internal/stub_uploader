@@ -1,3 +1,13 @@
+## [3.6.1.20261216](https://pypi.org/project/types-networkx/3.6.1.20261216/) (2026-12-16)
+
+* Preserve node types and allow fractional harmonic centrality scores ([#17143](https://github.com/python/typeshed/pull/17143))
+
+* Accept a single node in reciprocity and type its results ([#17165](https://github.com/python/typeshed/pull/17165))
+
+* Fix the return types of bridges and local_bridges ([#17181](https://github.com/python/typeshed/pull/17181))
+
+* Fix the item type of biconnected_components ([#17180](https://github.com/python/typeshed/pull/17180))
+
 ## [3.6.1.20261204](https://pypi.org/project/types-networkx/3.6.1.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

@@ -1,3 +1,7 @@
+## [8.2.0.20261216](https://pypi.org/project/types-qrcode/8.2.0.20261216/) (2026-12-16)
+
+* Allow string filenames in qrcode PyPNGImage.save ([#17095](https://github.com/python/typeshed/pull/17095))
+
 ## [8.2.0.20261205](https://pypi.org/project/types-qrcode/8.2.0.20261205/) (2026-12-05)
 
 * Accept non-terminal writers in print_ascii ([#16999](https://github.com/python/typeshed/pull/16999))

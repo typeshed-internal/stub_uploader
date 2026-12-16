@@ -1,3 +1,9 @@
+## [1.8.0.20261216](https://pypi.org/project/types-fanstatic/1.8.0.20261216/) (2026-12-16)
+
+* Bump fanstatic to 1.8.* ([#16414](https://github.com/python/typeshed/pull/16414))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## 1.7.0.20260508 (2026-05-08)
 
 Import some items from typing instead of typing_extensions ([#15711](https://github.com/python/typeshed/pull/15711))

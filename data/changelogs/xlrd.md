@@ -1,3 +1,7 @@
+## [2.0.0.20261216](https://pypi.org/project/types-xlrd/2.0.0.20261216/) (2026-12-16)
+
+* Allow all sheet indices in Name.scope ([#17065](https://github.com/python/typeshed/pull/17065))
+
 ## [2.0.0.20261206](https://pypi.org/project/types-xlrd/2.0.0.20261206/) (2026-12-06)
 
 * Correct the value types returned by Sheet ([#16997](https://github.com/python/typeshed/pull/16997))

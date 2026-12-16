@@ -1,3 +1,7 @@
+## [2026.6.0.20261216](https://pypi.org/project/types-pytz/2026.6.0.20261216/) (2026-12-16)
+
+* Narrow DstTzInfo.dst by datetime argument ([#17150](https://github.com/python/typeshed/pull/17150))
+
 ## [2026.6.0.20261206](https://pypi.org/project/types-pytz/2026.6.0.20261206/) (2026-12-06)
 
 * Correct fixed-offset timezone types ([#17032](https://github.com/python/typeshed/pull/17032))
