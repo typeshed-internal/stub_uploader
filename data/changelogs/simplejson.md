@@ -1,3 +1,7 @@
+## [4.3.0.20261217](https://pypi.org/project/types-simplejson/4.3.0.20261217/) (2026-12-17)
+
+* Accept bytes in JSONDecoder.decode ([#17197](https://github.com/python/typeshed/pull/17197))
+
 ## [4.3.0.20261216](https://pypi.org/project/types-simplejson/4.3.0.20261216/) (2026-12-16)
 
 * Accept binary readers and write-only text streams ([#17163](https://github.com/python/typeshed/pull/17163))

@@ -1,3 +1,9 @@
+## [3.4.0.20261217](https://pypi.org/project/types-ibm-db/3.4.0.20261217/) (2026-12-17)
+
+* Update to 3.4.0 ([#17160](https://github.com/python/typeshed/pull/17160))
+
+    Co-authored-by: Ayham970 <173636158+Ayham970@users.noreply.github.com>
+
 ## [3.3.0.20260827](https://pypi.org/project/types-ibm-db/3.3.0.20260827/) (2026-08-27)
 
 * Bump to 3.3.0 ([#16253](https://github.com/python/typeshed/pull/16253))

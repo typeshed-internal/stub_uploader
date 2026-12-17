@@ -1,3 +1,12 @@
+## [7.2.0.20261217](https://pypi.org/project/types-docker/7.2.0.20261217/) (2026-12-17)
+
+* Annotate credential store helpers in auth ([#17036](https://github.com/python/typeshed/pull/17036))
+
+    - AuthConfig.creds_store: str | None; cred_helpers: dict[str, str]
+    - get_credential_store (method and function): str | None
+    - resolve_authconfig (method and function): dict[str, Incomplete] | None
+    - AuthConfig.get_all_credentials: dict[str, Incomplete]
+
 ## [7.2.0.20261216](https://pypi.org/project/types-docker/7.2.0.20261216/) (2026-12-16)
 
 * Replace FloatInt with float | int ([#17189](https://github.com/python/typeshed/pull/17189))

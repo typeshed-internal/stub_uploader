@@ -1,3 +1,15 @@
+## [3.11.4.20261217](https://pypi.org/project/types-Markdown/3.11.4.20261217/) (2026-12-17)
+
+* Accept output format strings ([#16984](https://github.com/python/typeshed/pull/16984))
+
+    Co-authored-by: Lushiyao5 <321342421+Lushiyao5@users.noreply.github.com>
+
+* Type the table of contents outputs ([#16981](https://github.com/python/typeshed/pull/16981))
+
+    Co-authored-by: Lushiyao5 <321342421+Lushiyao5@users.noreply.github.com>
+
+* Preserve the signature of deprecated functions ([#17016](https://github.com/python/typeshed/pull/17016))
+
 ## [3.11.4.20261216](https://pypi.org/project/types-Markdown/3.11.4.20261216/) (2026-12-16)
 
 * Allow missing titles in Markdown.references ([#17151](https://github.com/python/typeshed/pull/17151))

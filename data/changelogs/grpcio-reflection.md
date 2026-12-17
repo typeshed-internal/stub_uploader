@@ -1,3 +1,7 @@
+## [1.0.0.20261217](https://pypi.org/project/types-grpcio-reflection/1.0.0.20261217/) (2026-12-17)
+
+* Replace Incomplete with the generated types ([#17199](https://github.com/python/typeshed/pull/17199))
+
 ## 1.0.0.20260508 (2026-05-08)
 
 Import some items from typing instead of typing_extensions ([#15711](https://github.com/python/typeshed/pull/15711))

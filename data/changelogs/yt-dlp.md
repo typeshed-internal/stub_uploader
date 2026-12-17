@@ -1,3 +1,9 @@
+## [2026.12.12.20261217](https://pypi.org/project/types-yt-dlp/2026.12.12.20261217/) (2026-12-17)
+
+* Bump yt-dlp to 2026.12.12 ([#16594](https://github.com/python/typeshed/pull/16594))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [2026.8.19.20261204](https://pypi.org/project/types-yt-dlp/2026.8.19.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

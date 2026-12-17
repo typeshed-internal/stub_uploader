@@ -1,3 +1,9 @@
+## [4.5.3.20261217](https://pypi.org/project/types-peewee/4.5.3.20261217/) (2026-12-17)
+
+* Preserve TOML comments when stubsabot updates metadata ([#17202](https://github.com/python/typeshed/pull/17202))
+
+    Normalize only incoming keyword arguments so tomlkit updates existing keys in place. Restore comments moved by earlier updates to peewee, pytz, and TensorFlow.
+
 ## [4.5.3.20261216](https://pypi.org/project/types-peewee/4.5.3.20261216/) (2026-12-16)
 
 * Replace FloatInt with float ([#17132](https://github.com/python/typeshed/pull/17132))

@@ -1,3 +1,7 @@
+## [0.13.2.20261217](https://pypi.org/project/types-seaborn/0.13.2.20261217/) (2026-12-17)
+
+* Accept a `Colormap` palette in categorical plots ([#16590](https://github.com/python/typeshed/pull/16590))
+
 ## [0.13.2.20261204](https://pypi.org/project/types-seaborn/0.13.2.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

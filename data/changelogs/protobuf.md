@@ -1,3 +1,9 @@
+## [7.36.2.20261217](https://pypi.org/project/types-protobuf/7.36.2.20261217/) (2026-12-17)
+
+* Bump protobuf to ~=7.36.2 ([#16276](https://github.com/python/typeshed/pull/16276))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [7.35.1.20261215](https://pypi.org/project/types-protobuf/7.35.1.20261215/) (2026-12-15)
 
 * proto.parse_length_prefixed can return None ([#16879](https://github.com/python/typeshed/pull/16879))

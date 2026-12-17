@@ -1,3 +1,14 @@
+## [4.70.0.20261217](https://pypi.org/project/types-tqdm/4.70.0.20261217/) (2026-12-17)
+
+* Include exceptions in asyncio gather result types ([#16858](https://github.com/python/typeshed/pull/16858))
+
+    Co-authored-by: Lushiyao5 <321342421+Lushiyao5@users.noreply.github.com> \
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
+* Improve tqdm.contrib.tzip annotations ([#16942](https://github.com/python/typeshed/pull/16942))
+
+* Improvements for tqdm 4.70.2 ([#17192](https://github.com/python/typeshed/pull/17192))
+
 ## [4.70.0.20261216](https://pypi.org/project/types-tqdm/4.70.0.20261216/) (2026-12-16)
 
 * Update stubs for 4.70.2 ([#17187](https://github.com/python/typeshed/pull/17187))

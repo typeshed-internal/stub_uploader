@@ -1,3 +1,9 @@
+## [8.3.0.20261217](https://pypi.org/project/types-qrcode/8.3.0.20261217/) (2026-12-17)
+
+* Bump qrcode to 8.3.* ([#17184](https://github.com/python/typeshed/pull/17184))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [8.2.0.20261216](https://pypi.org/project/types-qrcode/8.2.0.20261216/) (2026-12-16)
 
 * Allow string filenames in qrcode PyPNGImage.save ([#17095](https://github.com/python/typeshed/pull/17095))

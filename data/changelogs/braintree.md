@@ -1,3 +1,9 @@
+## [4.48.0.20261217](https://pypi.org/project/types-braintree/4.48.0.20261217/) (2026-12-17)
+
+* Bump braintree to 4.48.* ([#16571](https://github.com/python/typeshed/pull/16571))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [4.47.0.20261216](https://pypi.org/project/types-braintree/4.47.0.20261216/) (2026-12-16)
 
 * VisaCheckoutCard.expiration_date can return None ([#16867](https://github.com/python/typeshed/pull/16867))

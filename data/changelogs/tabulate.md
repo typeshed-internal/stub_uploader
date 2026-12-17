@@ -1,3 +1,7 @@
+## [0.10.0.20261217](https://pypi.org/project/types-tabulate/0.10.0.20261217/) (2026-12-17)
+
+* Accept dataclass rows and None in maxheadercolwidths ([#16821](https://github.com/python/typeshed/pull/16821))
+
 ## [0.10.0.20261206](https://pypi.org/project/types-tabulate/0.10.0.20261206/) (2026-12-06)
 
 * Accept DataFrame-like objects in tabulate() ([#16946](https://github.com/python/typeshed/pull/16946))

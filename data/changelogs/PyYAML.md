@@ -1,3 +1,7 @@
+## [6.0.12.20261217](https://pypi.org/project/types-PyYAML/6.0.12.20261217/) (2026-12-17)
+
+* Allow specific node types in add_constructor handlers ([#9157](https://github.com/python/typeshed/pull/9157))
+
 ## [6.0.12.20261216](https://pypi.org/project/types-PyYAML/6.0.12.20261216/) (2026-12-16)
 
 * Replace FloatInt with proper types ([#17190](https://github.com/python/typeshed/pull/17190))

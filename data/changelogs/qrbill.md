@@ -1,3 +1,9 @@
+## [1.3.0.20261217](https://pypi.org/project/types-qrbill/1.3.0.20261217/) (2026-12-17)
+
+* Bump qrbill to 1.3.* ([#16915](https://github.com/python/typeshed/pull/16915))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [1.2.0.20261216](https://pypi.org/project/types-qrbill/1.2.0.20261216/) (2026-12-16)
 
 * Replace FloatInt with proper types ([#17041](https://github.com/python/typeshed/pull/17041))

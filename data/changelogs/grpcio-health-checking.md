@@ -1,3 +1,7 @@
+## [1.86.0.20261217](https://pypi.org/project/types-grpcio-health-checking/1.86.0.20261217/) (2026-12-17)
+
+* Replace Incomplete with the generated types ([#17199](https://github.com/python/typeshed/pull/17199))
+
 ## [1.86.0.20261212](https://pypi.org/project/types-grpcio-health-checking/1.86.0.20261212/) (2026-12-12)
 
 * Bump grpcio-health-checking to 1.86.* ([#16927](https://github.com/python/typeshed/pull/16927))

@@ -1,3 +1,11 @@
+## [1.1.1.20261217](https://pypi.org/project/types-xmltodict/1.1.1.20261217/) (2026-12-17)
+
+* Accept iterators of text and byte chunks in parse ([#17200](https://github.com/python/typeshed/pull/17200))
+
+    xmltodict 1.1.1 checks for Iterator and passes each chunk to Expat. Accept ordinary iterators and string chunks while preserving buffer support.
+
+    Co-authored-by: vamshi <231398015+vamshi10296@users.noreply.github.com>
+
 ## [1.1.1.20261216](https://pypi.org/project/types-xmltodict/1.1.1.20261216/) (2026-12-16)
 
 * Fix xmltodict force_list and force_cdata callback types ([#17108](https://github.com/python/typeshed/pull/17108))

@@ -1,3 +1,9 @@
+## [2026.6.0.20261217](https://pypi.org/project/types-pytz/2026.6.0.20261217/) (2026-12-17)
+
+* Preserve TOML comments when stubsabot updates metadata ([#17202](https://github.com/python/typeshed/pull/17202))
+
+    Normalize only incoming keyword arguments so tomlkit updates existing keys in place. Restore comments moved by earlier updates to peewee, pytz, and TensorFlow.
+
 ## [2026.6.0.20261216](https://pypi.org/project/types-pytz/2026.6.0.20261216/) (2026-12-16)
 
 * Narrow DstTzInfo.dst by datetime argument ([#17150](https://github.com/python/typeshed/pull/17150))

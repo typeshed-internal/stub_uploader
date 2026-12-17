@@ -1,3 +1,7 @@
+## [2.9.0.20261217](https://pypi.org/project/types-python-dateutil/2.9.0.20261217/) (2026-12-17)
+
+* Replace FloatInt with proper types ([#17039](https://github.com/python/typeshed/pull/17039))
+
 ## [2.9.0.20261216](https://pypi.org/project/types-python-dateutil/2.9.0.20261216/) (2026-12-16)
 
 * tzrange.transitions() can return None ([#16870](https://github.com/python/typeshed/pull/16870))

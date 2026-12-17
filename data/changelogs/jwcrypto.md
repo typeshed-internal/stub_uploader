@@ -1,3 +1,9 @@
+## [1.6.4.20261217](https://pypi.org/project/types-jwcrypto/1.6.4.20261217/) (2026-12-17)
+
+* Bump jwcrypto to 1.6.4 ([#16898](https://github.com/python/typeshed/pull/16898))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [1.6.1.20260928](https://pypi.org/project/types-jwcrypto/1.6.1.20260928/) (2026-09-28)
 
 * Bump jwcrypto to 1.6.1 ([#16397](https://github.com/python/typeshed/pull/16397))

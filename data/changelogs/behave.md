@@ -1,3 +1,7 @@
+## [1.3.0.20261217](https://pypi.org/project/types-behave/1.3.0.20261217/) (2026-12-17)
+
+* Complete the public API of behave.fixture ([#17170](https://github.com/python/typeshed/pull/17170))
+
 ## [1.3.0.20261205](https://pypi.org/project/types-behave/1.3.0.20261205/) (2026-12-05)
 
 * Add step matcher functions ([#16564](https://github.com/python/typeshed/pull/16564))

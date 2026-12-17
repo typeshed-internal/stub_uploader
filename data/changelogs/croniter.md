@@ -1,3 +1,11 @@
+## [8.0.0.20261217](https://pypi.org/project/types-croniter/8.0.0.20261217/) (2026-12-17)
+
+* Correct the type of `croniter.expanded` ([#16940](https://github.com/python/typeshed/pull/16940))
+
+* Bump croniter to 8.0.0 ([#16749](https://github.com/python/typeshed/pull/16749))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [7.0.0.20261216](https://pypi.org/project/types-croniter/7.0.0.20261216/) (2026-12-16)
 
 * Update stubs for 7.0.0 ([#17061](https://github.com/python/typeshed/pull/17061))

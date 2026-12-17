@@ -1,3 +1,9 @@
+## [5.1.0.20261217](https://pypi.org/project/types-reportlab/5.1.0.20261217/) (2026-12-17)
+
+* reportlab: fix return type
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [5.1.0.20261204](https://pypi.org/project/types-reportlab/5.1.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

@@ -1,3 +1,19 @@
+## [3.7.0.20261217](https://pypi.org/project/types-networkx/3.7.0.20261217/) (2026-12-17)
+
+* Bump networkx to 3.7 ([#16424](https://github.com/python/typeshed/pull/16424))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
+* Overload single_source/multi_source dijkstra and bellman_ford on target ([#16746](https://github.com/python/typeshed/pull/16746))
+
+    These three functions return (distance, path) when target is given and
+    (distances, paths) otherwise, but the stubs returned the union of both so
+    callers had to narrow manually. Split each into @overload on target,
+    mirroring the existing shortest_path overloads in generic.pyi, and drop the
+    stale # TODO: overload on target comments.
+
+    Fixes #16744
+
 ## [3.6.1.20261216](https://pypi.org/project/types-networkx/3.6.1.20261216/) (2026-12-16)
 
 * Preserve node types and allow fractional harmonic centrality scores ([#17143](https://github.com/python/typeshed/pull/17143))

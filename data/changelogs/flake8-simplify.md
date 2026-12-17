@@ -1,3 +1,9 @@
+## [0.31.0.20261217](https://pypi.org/project/types-flake8-simplify/0.31.0.20261217/) (2026-12-17)
+
+* Bump flake8-simplify to 0.31.* ([#16491](https://github.com/python/typeshed/pull/16491))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## 0.30.0.20260408 (2026-04-08)
 
 Use dashes instead of underscores for METADATA.toml field names ([#15614](https://github.com/python/typeshed/pull/15614))

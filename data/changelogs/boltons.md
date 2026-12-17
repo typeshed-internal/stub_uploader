@@ -1,3 +1,13 @@
+## [26.2.0.20261217](https://pypi.org/project/types-boltons/26.2.0.20261217/) (2026-12-17)
+
+* Type OrderedMultiDict.todict multi results ([#17053](https://github.com/python/typeshed/pull/17053))
+
+    Co-authored-by: Lushiyao5 <321342421+Lushiyao5@users.noreply.github.com>
+
+* Preserve classproperty getter types ([#17050](https://github.com/python/typeshed/pull/17050))
+
+    Co-authored-by: Lushiyao5 <321342421+Lushiyao5@users.noreply.github.com>
+
 ## [26.2.0.20261216](https://pypi.org/project/types-boltons/26.2.0.20261216/) (2026-12-16)
 
 * Bump boltons to 26.2.* ([#16362](https://github.com/python/typeshed/pull/16362))

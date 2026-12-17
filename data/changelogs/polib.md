@@ -1,3 +1,7 @@
+## [1.2.0.20261217](https://pypi.org/project/types-polib/1.2.0.20261217/) (2026-12-17)
+
+* Accept path-like objects when reading and saving catalogs ([#17152](https://github.com/python/typeshed/pull/17152))
+
 ## [1.2.0.20261216](https://pypi.org/project/types-polib/1.2.0.20261216/) (2026-12-16)
 
 * Add missing keyword arguments to POFile and MOFile constructors ([#17086](https://github.com/python/typeshed/pull/17086))

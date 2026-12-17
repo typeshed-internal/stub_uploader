@@ -1,3 +1,13 @@
+## [7.2.2.20261217](https://pypi.org/project/types-psutil/7.2.2.20261217/) (2026-12-17)
+
+* Accept supported disk_usage path inputs ([#16775](https://github.com/python/typeshed/pull/16775))
+
+* Fix None return types of wait, ionice, rlimit, cpu_freq, net_io_counters ([#16824](https://github.com/python/typeshed/pull/16824))
+
+* Replace FloatInt in CPU times, users and sensor fields ([#17038](https://github.com/python/typeshed/pull/17038))
+
+    Co-authored-by: Jelle Zijlstra <jelle.zijlstra@gmail.com>
+
 ## [7.2.2.20261216](https://pypi.org/project/types-psutil/7.2.2.20261216/) (2026-12-16)
 
 * Fix type of suser.pid ([#17124](https://github.com/python/typeshed/pull/17124))

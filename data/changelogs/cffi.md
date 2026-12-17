@@ -1,3 +1,7 @@
+## [2.1.0.20261217](https://pypi.org/project/types-cffi/2.1.0.20261217/) (2026-12-17)
+
+* Improve CField, CType, _CDataBase, buffer ([#15530](https://github.com/python/typeshed/pull/15530))
+
 ## [2.1.0.20261216](https://pypi.org/project/types-cffi/2.1.0.20261216/) (2026-12-16)
 
 * Replace FloatInt with proper types ([#17139](https://github.com/python/typeshed/pull/17139))
