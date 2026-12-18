@@ -1,3 +1,7 @@
+## [1.1.11.20261218](https://pypi.org/project/types-html5lib/1.1.11.20261218/) (2026-12-18)
+
+* Type HTMLParser's tree, errors, log and innerHTML, and the serializer's errors ([#17212](https://github.com/python/typeshed/pull/17212))
+
 ## 1.1.11.20260518 (2026-05-18)
 
 Upgrade black to 26.5.0 ([#15801](https://github.com/python/typeshed/pull/15801))

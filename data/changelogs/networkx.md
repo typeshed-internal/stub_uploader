@@ -1,3 +1,7 @@
+## [3.7.0.20261218](https://pypi.org/project/types-networkx/3.7.0.20261218/) (2026-12-18)
+
+* Accept undirected graphs in chordless_cycles ([#17215](https://github.com/python/typeshed/pull/17215))
+
 ## [3.7.0.20261217](https://pypi.org/project/types-networkx/3.7.0.20261217/) (2026-12-17)
 
 * Bump networkx to 3.7 ([#16424](https://github.com/python/typeshed/pull/16424))

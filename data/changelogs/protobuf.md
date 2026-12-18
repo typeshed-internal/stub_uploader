@@ -1,3 +1,18 @@
+## [7.37.0.20261218](https://pypi.org/project/types-protobuf/7.37.0.20261218/) (2026-12-18)
+
+* Bump protobuf to ~=7.37.0 ([#17207](https://github.com/python/typeshed/pull/17207))
+
+    Release: https://pypi.org/pypi/protobuf/7.37.0 \
+    Homepage: https://developers.google.com/protocol-buffers/ \
+    Repository: https://github.com/protocolbuffers/protobuf \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/protobuf
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [7.36.2.20261217](https://pypi.org/project/types-protobuf/7.36.2.20261217/) (2026-12-17)
 
 * Bump protobuf to ~=7.36.2 ([#16276](https://github.com/python/typeshed/pull/16276))

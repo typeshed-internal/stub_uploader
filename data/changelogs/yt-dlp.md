@@ -1,3 +1,7 @@
+## [2026.12.12.20261218](https://pypi.org/project/types-yt-dlp/2026.12.12.20261218/) (2026-12-18)
+
+* Fix types of number parsing and formatting helpers ([#16947](https://github.com/python/typeshed/pull/16947))
+
 ## [2026.12.12.20261217](https://pypi.org/project/types-yt-dlp/2026.12.12.20261217/) (2026-12-17)
 
 * Bump yt-dlp to 2026.12.12 ([#16594](https://github.com/python/typeshed/pull/16594))

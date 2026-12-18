@@ -1,3 +1,23 @@
+## [2.22.0.20261218](https://pypi.org/project/types-tensorflow/2.22.0.20261218/) (2026-12-18)
+
+* Bump tensorflow to ~=2.22.0 ([#17211](https://github.com/python/typeshed/pull/17211))
+
+    Release: https://pypi.org/pypi/tensorflow/2.22.0 \
+    Homepage: https://www.tensorflow.org/ \
+    Repository: https://github.com/tensorflow/tensorflow \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/tensorflow \
+    Diff: https://github.com/tensorflow/tensorflow/compare/v2.21.0...v2.22.0
+
+    Stubsabot analysis of the diff between the two releases:
+     - Total lines of Python code added: 47.
+     - Total lines of Python code deleted: 20.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [2.21.0.20261217](https://pypi.org/project/types-tensorflow/2.21.0.20261217/) (2026-12-17)
 
 * Preserve TOML comments when stubsabot updates metadata ([#17202](https://github.com/python/typeshed/pull/17202))

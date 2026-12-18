@@ -1,3 +1,7 @@
+## [26.2.0.20261218](https://pypi.org/project/types-boltons/26.2.0.20261218/) (2026-12-18)
+
+* Preserve element types in unique and unique_iter ([#17219](https://github.com/python/typeshed/pull/17219))
+
 ## [26.2.0.20261217](https://pypi.org/project/types-boltons/26.2.0.20261217/) (2026-12-17)
 
 * Type OrderedMultiDict.todict multi results ([#17053](https://github.com/python/typeshed/pull/17053))

@@ -1,3 +1,9 @@
+## [8.3.0.20261218](https://pypi.org/project/types-qrcode/8.3.0.20261218/) (2026-12-18)
+
+* Reflect cache invalidation in QRCode.data_cache ([#17218](https://github.com/python/typeshed/pull/17218))
+
+    QRCode starts with an empty cache, populates it when building the matrix, and resets it to None when data changes or the code is cleared.
+
 ## [8.3.0.20261217](https://pypi.org/project/types-qrcode/8.3.0.20261217/) (2026-12-17)
 
 * Bump qrcode to 8.3.* ([#17184](https://github.com/python/typeshed/pull/17184))

@@ -1,3 +1,7 @@
+## [2.9.0.20261218](https://pypi.org/project/types-python-dateutil/2.9.0.20261218/) (2026-12-18)
+
+* Revert making datetime generic over tzinfo ([#17223](https://github.com/python/typeshed/pull/17223))
+
 ## [2.9.0.20261217](https://pypi.org/project/types-python-dateutil/2.9.0.20261217/) (2026-12-17)
 
 * Replace FloatInt with proper types ([#17039](https://github.com/python/typeshed/pull/17039))

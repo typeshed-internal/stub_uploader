@@ -1,3 +1,25 @@
+## [1.9.12.20261218](https://pypi.org/project/types-Authlib/1.9.12.20261218/) (2026-12-18)
+
+* Bump Authlib to 1.9.12 ([#17206](https://github.com/python/typeshed/pull/17206))
+
+    Release: https://pypi.org/pypi/Authlib/1.9.12 \
+    Repository: https://github.com/authlib/authlib \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/Authlib \
+    Diff: https://github.com/authlib/authlib/compare/v1.9.11...v1.9.12
+
+    Stubsabot analysis of the diff between the two releases:
+     - 0 public Python files have been added.
+     - 0 files included in typeshed's stubs have been deleted.
+     - 8 files included in typeshed's stubs have been modified or renamed.
+     - Total lines of Python code added: 173.
+     - Total lines of Python code deleted: 27.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [1.9.11.20261216](https://pypi.org/project/types-Authlib/1.9.11.20261216/) (2026-12-16)
 
 * Update to 1.9.11 ([#17156](https://github.com/python/typeshed/pull/17156))

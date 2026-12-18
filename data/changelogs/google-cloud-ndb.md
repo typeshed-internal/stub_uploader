@@ -1,3 +1,18 @@
+## [2.7.0.20261218](https://pypi.org/project/types-google-cloud-ndb/2.7.0.20261218/) (2026-12-18)
+
+* Bump google-cloud-ndb to 2.7.* ([#17205](https://github.com/python/typeshed/pull/17205))
+
+    Release: https://pypi.org/pypi/google-cloud-ndb/2.7.2 \
+    Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-ndb \
+    Repository: https://github.com/googleapis/python-ndb \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/google-cloud-ndb
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [2.6.0.20261217](https://pypi.org/project/types-google-cloud-ndb/2.6.0.20261217/) (2026-12-17)
 
 * Annotate metadata query functions ([#17020](https://github.com/python/typeshed/pull/17020))

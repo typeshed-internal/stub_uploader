@@ -1,3 +1,26 @@
+## [4.1.0.20261218](https://pypi.org/project/types-pyflakes/4.1.0.20261218/) (2026-12-18)
+
+* Bump pyflakes to 4.1.* ([#17209](https://github.com/python/typeshed/pull/17209))
+
+    Release: https://pypi.org/pypi/pyflakes/4.1.0 \
+    Homepage: https://github.com/PyCQA/pyflakes \
+    Repository: https://github.com/PyCQA/pyflakes \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/pyflakes \
+    Diff: https://github.com/PyCQA/pyflakes/compare/4.0.3...4.1.0
+
+    Stubsabot analysis of the diff between the two releases:
+     - 0 public Python files have been added.
+     - 0 files included in typeshed's stubs have been deleted.
+     - 2 files included in typeshed's stubs have been modified or renamed: `pyflakes/__init__.py`, `pyflakes/checker.py`.
+     - Total lines of Python code added: 50.
+     - Total lines of Python code deleted: 48.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [4.0.0.20261216](https://pypi.org/project/types-pyflakes/4.0.0.20261216/) (2026-12-16)
 
 * Bump pyflakes to 4.0.* ([#16432](https://github.com/python/typeshed/pull/16432))
