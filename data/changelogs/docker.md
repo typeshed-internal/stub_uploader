@@ -1,3 +1,7 @@
+## [7.2.0.20261219](https://pypi.org/project/types-docker/7.2.0.20261219/) (2026-12-19)
+
+* Run stubtest on docker.transport.sshconn ([#17236](https://github.com/python/typeshed/pull/17236))
+
 ## [7.2.0.20261217](https://pypi.org/project/types-docker/7.2.0.20261217/) (2026-12-17)
 
 * Annotate credential store helpers in auth ([#17036](https://github.com/python/typeshed/pull/17036))

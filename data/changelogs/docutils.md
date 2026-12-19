@@ -1,3 +1,19 @@
+## [0.23.2.20261219](https://pypi.org/project/types-docutils/0.23.2.20261219/) (2026-12-19)
+
+* Bump docutils to 0.23.2 ([#17230](https://github.com/python/typeshed/pull/17230))
+
+    Release: https://pypi.org/pypi/docutils/0.23.2 \
+    Homepage: https://docutils.sourceforge.io \
+    Repository: https://sourceforge.net/p/docutils/code \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/docutils \
+    Changelog: https://docutils.sourceforge.io/HISTORY.html
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [0.23.1.20261215](https://pypi.org/project/types-docutils/0.23.1.20261215/) (2026-12-15)
 
 * Reporter.debug() can return None ([#16882](https://github.com/python/typeshed/pull/16882))
