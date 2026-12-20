@@ -1,3 +1,7 @@
+## [6.0.12.20261220](https://pypi.org/project/types-PyYAML/6.0.12.20261220/) (2026-12-20)
+
+* Complete event emission and serialization types ([#16774](https://github.com/python/typeshed/pull/16774))
+
 ## [6.0.12.20261217](https://pypi.org/project/types-PyYAML/6.0.12.20261217/) (2026-12-17)
 
 * Allow specific node types in add_constructor handlers ([#9157](https://github.com/python/typeshed/pull/9157))

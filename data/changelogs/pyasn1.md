@@ -1,3 +1,7 @@
+## [0.6.0.20261220](https://pypi.org/project/types-pyasn1/0.6.0.20261220/) (2026-12-20)
+
+* Add return type annotations for `pyasn1.codecs.ber.encode` ([#16589](https://github.com/python/typeshed/pull/16589))
+
 ## [0.6.0.20261113](https://pypi.org/project/types-pyasn1/0.6.0.20261113/) (2026-11-13)
 
 * Partially replace `complex` with `complex | float | int` ([#16743](https://github.com/python/typeshed/pull/16743))

@@ -1,3 +1,7 @@
+## [3.0.13.20261220](https://pypi.org/project/types-kafka-python/3.0.13.20261220/) (2026-12-20)
+
+* Replace FloatInt with proper types ([#17191](https://github.com/python/typeshed/pull/17191))
+
 ## [3.0.13.20261216](https://pypi.org/project/types-kafka-python/3.0.13.20261216/) (2026-12-16)
 
 * Type subscription pause and offset reset queries ([#17019](https://github.com/python/typeshed/pull/17019))

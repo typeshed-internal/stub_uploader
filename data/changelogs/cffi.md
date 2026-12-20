@@ -1,3 +1,7 @@
+## [2.1.0.20261220](https://pypi.org/project/types-cffi/2.1.0.20261220/) (2026-12-20)
+
+* Correct from_buffer overloads for writable buffers ([#17015](https://github.com/python/typeshed/pull/17015))
+
 ## [2.1.0.20261217](https://pypi.org/project/types-cffi/2.1.0.20261217/) (2026-12-17)
 
 * Improve CField, CType, _CDataBase, buffer ([#15530](https://github.com/python/typeshed/pull/15530))

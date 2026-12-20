@@ -1,3 +1,11 @@
+## [0.14.2.20261220](https://pypi.org/project/types-chevron/0.14.2.20261220/) (2026-12-20)
+
+* Accept template data in render scopes ([#17227](https://github.com/python/typeshed/pull/17227))
+
+    The renderer looks up names in a list of scopes, usually dictionaries. Rendering a section prepends its value by concatenating lists, which does not work with arbitrary mutable sequences.
+
+    Co-authored-by: vamshi <231398015+vamshi10296@users.noreply.github.com>
+
 ## 0.14.2.20260408 (2026-04-08)
 
 Use dashes instead of underscores for METADATA.toml field names ([#15614](https://github.com/python/typeshed/pull/15614))

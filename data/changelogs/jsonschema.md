@@ -1,3 +1,7 @@
+## [4.26.0.20261220](https://pypi.org/project/types-jsonschema/4.26.0.20261220/) (2026-12-20)
+
+* Annotate keyword validators as returning iterators ([#16722](https://github.com/python/typeshed/pull/16722))
+
 ## [4.26.0.20261006](https://pypi.org/project/types-jsonschema/4.26.0.20261006/) (2026-10-06)
 
 * Enable Ruff rule RUF036 ([#16477](https://github.com/python/typeshed/pull/16477))

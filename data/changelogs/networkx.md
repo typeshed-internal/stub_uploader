@@ -1,3 +1,7 @@
+## [3.7.0.20261220](https://pypi.org/project/types-networkx/3.7.0.20261220/) (2026-12-20)
+
+* Accept custom attributes in unweighted shortest paths ([#16897](https://github.com/python/typeshed/pull/16897))
+
 ## [3.7.0.20261218](https://pypi.org/project/types-networkx/3.7.0.20261218/) (2026-12-18)
 
 * Accept undirected graphs in chordless_cycles ([#17215](https://github.com/python/typeshed/pull/17215))

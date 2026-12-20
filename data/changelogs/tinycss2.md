@@ -1,3 +1,11 @@
+## [1.5.1.20261220](https://pypi.org/project/types-tinycss2/1.5.1.20261220/) (2026-12-20)
+
+* Accept single tokens in parse_color ([#17224](https://github.com/python/typeshed/pull/17224))
+
+    Each parser accesses the type of a single token when given non-string input. Lists and generators raise AttributeError instead of parsing as colors.
+
+    Co-authored-by: vamshi <231398015+vamshi10296@users.noreply.github.com>
+
 ## [1.5.1.20261216](https://pypi.org/project/types-tinycss2/1.5.1.20261216/) (2026-12-16)
 
 * Replace FloatInt with proper types ([#16994](https://github.com/python/typeshed/pull/16994))

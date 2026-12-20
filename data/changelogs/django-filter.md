@@ -1,3 +1,13 @@
+## [26.2.0.20261220](https://pypi.org/project/types-django-filter/26.2.0.20261220/) (2026-12-20)
+
+* add support for callable queryset getter ([#16453](https://github.com/python/typeshed/pull/16453))
+
+* Mark to_html, BaseCSVWidget.value_from_datadict and filter_for_lookup as possibly None ([#16877](https://github.com/python/typeshed/pull/16877))
+
+* Correct translate_validation types ([#17222](https://github.com/python/typeshed/pull/17222))
+
+    Accept Django ErrorDict and return DRF ValidationError. Type FilterSet.errors as ErrorDict so callers can pass it directly, and declare the optional DRF stubs dependency.
+
 ## [26.2.0.20261107](https://pypi.org/project/types-django-filter/26.2.0.20261107/) (2026-11-07)
 
 * Mark always-set FilterSet and OrderingFilter attributes non-optional ([#16712](https://github.com/python/typeshed/pull/16712))

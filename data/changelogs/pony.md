@@ -1,3 +1,7 @@
+## [0.7.20.20261220](https://pypi.org/project/types-pony/0.7.20.20261220/) (2026-12-20)
+
+* Annotate Database attributes and query statistics ([#17147](https://github.com/python/typeshed/pull/17147))
+
 ## [0.7.20.20261206](https://pypi.org/project/types-pony/0.7.20.20261206/) (2026-12-06)
 
 * Replace FloatInt with proper types ([#17004](https://github.com/python/typeshed/pull/17004))

@@ -1,3 +1,9 @@
+## [5.1.3.20261220](https://pypi.org/project/types-reportlab/5.1.3.20261220/) (2026-12-20)
+
+* Fix Canvas initialFontName and annotate some canvas helpers ([#17220](https://github.com/python/typeshed/pull/17220))
+
+* Update to 5.1.3 ([#17240](https://github.com/python/typeshed/pull/17240))
+
 ## [5.1.0.20261217](https://pypi.org/project/types-reportlab/5.1.0.20261217/) (2026-12-17)
 
 * reportlab: fix return type

@@ -1,3 +1,7 @@
+## [0.9.0.20261220](https://pypi.org/project/types-www-authenticate/0.9.0.20261220/) (2026-12-20)
+
+* Annotate `parse`'s return value type ([#16718](https://github.com/python/typeshed/pull/16718))
+
 ## 0.9.0.20260518 (2026-05-18)
 
 Upgrade black to 26.5.0 ([#15801](https://github.com/python/typeshed/pull/15801))

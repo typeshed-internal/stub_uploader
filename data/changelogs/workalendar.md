@@ -1,3 +1,7 @@
+## [17.0.0.20261220](https://pypi.org/project/types-workalendar/17.0.0.20261220/) (2026-12-20)
+
+* Replace remaining `Incomplete` annotations ([#17063](https://github.com/python/typeshed/pull/17063))
+
 ## [17.0.0.20261008](https://pypi.org/project/types-workalendar/17.0.0.20261008/) (2026-10-08)
 
 * Enable Ruff `preview` and use human-readable rule names ([#16496](https://github.com/python/typeshed/pull/16496))

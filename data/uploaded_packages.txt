@@ -276,6 +276,7 @@ types-ujson
 types-unidiff
 types-untangle
 types-urllib3
+types-user-agents
 types-usersettings
 types-vobject
 types-waitress

@@ -1,3 +1,7 @@
+## [3.4.0.20261220](https://pypi.org/project/types-python-crontab/3.4.0.20261220/) (2026-12-20)
+
+* Correct CronTab collection and environment types ([#16759](https://github.com/python/typeshed/pull/16759))
+
 ## [3.4.0.20261216](https://pypi.org/project/types-python-crontab/3.4.0.20261216/) (2026-12-16)
 
 * Fix return types of CronItem time slice properties ([#16492](https://github.com/python/typeshed/pull/16492))

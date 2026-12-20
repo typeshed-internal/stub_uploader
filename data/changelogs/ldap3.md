@@ -1,3 +1,9 @@
+## [2.9.13.20261220](https://pypi.org/project/types-ldap3/2.9.13.20261220/) (2026-12-20)
+
+* Annotate Connection operations and helper functions ([#17221](https://github.com/python/typeshed/pull/17221))
+
+* Annotate generator functions as returning iterators ([#16723](https://github.com/python/typeshed/pull/16723))
+
 ## [2.9.13.20261122](https://pypi.org/project/types-ldap3/2.9.13.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

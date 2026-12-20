@@ -1,3 +1,7 @@
+## [312.0.0.20261220](https://pypi.org/project/types-pywin32/312.0.0.20261220/) (2026-12-20)
+
+* `pywin32/_win32typing.pyi`: Add missing `__iter__` and `__next__` to COM interfaces ([#17247](https://github.com/python/typeshed/pull/17247))
+
 ## [312.0.0.20261215](https://pypi.org/project/types-pywin32/312.0.0.20261215/) (2026-12-15)
 
 * Add pywin32 private c-extension modules that pywin32 itself needs ([#17177](https://github.com/python/typeshed/pull/17177))

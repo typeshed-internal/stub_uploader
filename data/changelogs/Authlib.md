@@ -1,3 +1,7 @@
+## [1.9.12.20261220](https://pypi.org/project/types-Authlib/1.9.12.20261220/) (2026-12-20)
+
+* Run stubtest on authlib.jose.drafts._jwe_enc_cryptodome ([#17237](https://github.com/python/typeshed/pull/17237))
+
 ## [1.9.12.20261218](https://pypi.org/project/types-Authlib/1.9.12.20261218/) (2026-12-18)
 
 * Bump Authlib to 1.9.12 ([#17206](https://github.com/python/typeshed/pull/17206))

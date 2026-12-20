@@ -1,3 +1,7 @@
+## [25.1.0.20261220](https://pypi.org/project/types-aiofiles/25.1.0.20261220/) (2026-12-20)
+
+* Fix wrapper signatures ([#17249](https://github.com/python/typeshed/pull/17249))
+
 ## [25.1.0.20261107](https://pypi.org/project/types-aiofiles/25.1.0.20261107/) (2026-11-07)
 
 * Make `AsyncSpooledTemporaryFile.fileno`/`rollover` awaitable ([#16719](https://github.com/python/typeshed/pull/16719))

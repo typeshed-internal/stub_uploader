@@ -1,3 +1,11 @@
+## [2.0.5.20261220](https://pypi.org/project/types-first/2.0.5.20261220/) (2026-12-20)
+
+* Narrow the result when key is a type predicate ([#17161](https://github.com/python/typeshed/pull/17161))
+
+    Narrow first() results when key is a type predicate
+
+    Co-authored-by: vamshi <231398015+vamshi10296@users.noreply.github.com>
+
 ## 2.0.5.20260408 (2026-04-08)
 
 Use dashes instead of underscores for METADATA.toml field names ([#15614](https://github.com/python/typeshed/pull/15614))

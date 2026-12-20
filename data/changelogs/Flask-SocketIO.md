@@ -1,3 +1,7 @@
+## [5.7.0.20261220](https://pypi.org/project/types-Flask-SocketIO/5.7.0.20261220/) (2026-12-20)
+
+* Replace Incomplete in handler, callback and test client annotations ([#17083](https://github.com/python/typeshed/pull/17083))
+
 ## [5.7.0.20261216](https://pypi.org/project/types-Flask-SocketIO/5.7.0.20261216/) (2026-12-16)
 
 * Replace FloatInt with float | int ([#17137](https://github.com/python/typeshed/pull/17137))

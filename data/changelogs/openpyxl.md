@@ -1,3 +1,15 @@
+## [3.1.5.20261220](https://pypi.org/project/types-openpyxl/3.1.5.20261220/) (2026-12-20)
+
+* Correct read-only worksheet cell types ([#16765](https://github.com/python/typeshed/pull/16765))
+
+* Type worksheet Sequence descriptors ([#17194](https://github.com/python/typeshed/pull/17194))
+
+* Type the series of each chart type ([#17195](https://github.com/python/typeshed/pull/17195))
+
+* Type workbook and chartsheet Sequence descriptors ([#17196](https://github.com/python/typeshed/pull/17196))
+
+* Accept read-only cell coordinates in DataValidation membership checks ([#17245](https://github.com/python/typeshed/pull/17245))
+
 ## [3.1.5.20261216](https://pypi.org/project/types-openpyxl/3.1.5.20261216/) (2026-12-16)
 
 * Type formula token lists ([#17018](https://github.com/python/typeshed/pull/17018))

@@ -1,3 +1,11 @@
+## [1.3.0.20261220](https://pypi.org/project/types-untangle/1.3.0.20261220/) (2026-12-20)
+
+* Accept open text and binary streams in parse ([#17226](https://github.com/python/typeshed/pull/17226))
+
+    The parser passes file-like objects directly to SAX. Reuse its source type and keep support for path objects returning bytes.
+
+    Co-authored-by: vamshi <231398015+vamshi10296@users.noreply.github.com>
+
 ## [1.3.0.20260928](https://pypi.org/project/types-untangle/1.3.0.20260928/) (2026-09-28)
 
 * Update to 1.3.* ([#16438](https://github.com/python/typeshed/pull/16438))

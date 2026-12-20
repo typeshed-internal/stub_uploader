@@ -1,3 +1,7 @@
+## [2.9.0.20261220](https://pypi.org/project/types-lupa/2.9.0.20261220/) (2026-12-20)
+
+* Update to 2.9.* ([#17239](https://github.com/python/typeshed/pull/17239))
+
 ## [2.8.0.20260827](https://pypi.org/project/types-lupa/2.8.0.20260827/) (2026-08-27)
 
 * Bump to 2.8.* and add lupa.lua55 stubs ([#16254](https://github.com/python/typeshed/pull/16254))

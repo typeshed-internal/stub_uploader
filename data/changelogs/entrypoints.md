@@ -1,3 +1,11 @@
+## [0.4.1.20261220](https://pypi.org/project/types-entrypoints/0.4.1.20261220/) (2026-12-20)
+
+* Correct optional metadata and the parse warning context manager ([#17225](https://github.com/python/typeshed/pull/17225))
+
+    A module can be loaded without naming an object, and the distribution name may omit the version. Both missing fields become None. Expose the context manager used to turn invalid entry points into warnings.
+
+    Co-authored-by: vamshi <231398015+vamshi10296@users.noreply.github.com>
+
 ## 0.4.1.20260408 (2026-04-08)
 
 Use dashes instead of underscores for METADATA.toml field names ([#15614](https://github.com/python/typeshed/pull/15614))

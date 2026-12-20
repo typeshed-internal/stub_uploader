@@ -1,3 +1,7 @@
+## [26.9.0.20261220](https://pypi.org/project/types-gevent/26.9.0.20261220/) (2026-12-20)
+
+* Add `__all__` to `gevent.subprocess` ([#17085](https://github.com/python/typeshed/pull/17085))
+
 ## [26.9.0.20261216](https://pypi.org/project/types-gevent/26.9.0.20261216/) (2026-12-16)
 
 * Allow False as the Timeout exception ([#17125](https://github.com/python/typeshed/pull/17125))

@@ -1,3 +1,7 @@
+## [1.8.3.20261220](https://pypi.org/project/types-python-jenkins/1.8.3.20261220/) (2026-12-20)
+
+* Replace remaining Incomplete annotations ([#17081](https://github.com/python/typeshed/pull/17081))
+
 ## [1.8.3.20261122](https://pypi.org/project/types-python-jenkins/1.8.3.20261122/) (2026-11-22)
 
 * Replace final `FloatInt` instances ([#16887](https://github.com/python/typeshed/pull/16887))

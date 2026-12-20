@@ -1,3 +1,7 @@
+## [1.1.1.20261220](https://pypi.org/project/types-xmltodict/1.1.1.20261220/) (2026-12-20)
+
+* Account for streaming in the return type of parse ([#17251](https://github.com/python/typeshed/pull/17251))
+
 ## [1.1.1.20261217](https://pypi.org/project/types-xmltodict/1.1.1.20261217/) (2026-12-17)
 
 * Accept iterators of text and byte chunks in parse ([#17200](https://github.com/python/typeshed/pull/17200))

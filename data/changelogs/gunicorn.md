@@ -1,3 +1,7 @@
+## [27.0.1.20261220](https://pypi.org/project/types-gunicorn/27.0.1.20261220/) (2026-12-20)
+
+* Type dirty app registries ([#17204](https://github.com/python/typeshed/pull/17204))
+
 ## [27.0.1.20261206](https://pypi.org/project/types-gunicorn/27.0.1.20261206/) (2026-12-06)
 
 * Replace FloatInt with proper types ([#16986](https://github.com/python/typeshed/pull/16986))
