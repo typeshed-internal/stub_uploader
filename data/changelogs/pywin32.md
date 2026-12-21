@@ -1,3 +1,7 @@
+## [312.0.0.20261221](https://pypi.org/project/types-pywin32/312.0.0.20261221/) (2026-12-21)
+
+* Update stubs for mypy 2.5.0 ([#17256](https://github.com/python/typeshed/pull/17256))
+
 ## [312.0.0.20261220](https://pypi.org/project/types-pywin32/312.0.0.20261220/) (2026-12-20)
 
 * `pywin32/_win32typing.pyi`: Add missing `__iter__` and `__next__` to COM interfaces ([#17247](https://github.com/python/typeshed/pull/17247))

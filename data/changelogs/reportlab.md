@@ -1,3 +1,7 @@
+## [5.1.3.20261221](https://pypi.org/project/types-reportlab/5.1.3.20261221/) (2026-12-21)
+
+* reportlab: Allow toColorOrNone(None) without an explicit default ([#17110](https://github.com/python/typeshed/pull/17110))
+
 ## [5.1.3.20261220](https://pypi.org/project/types-reportlab/5.1.3.20261220/) (2026-12-20)
 
 * Fix Canvas initialFontName and annotate some canvas helpers ([#17220](https://github.com/python/typeshed/pull/17220))

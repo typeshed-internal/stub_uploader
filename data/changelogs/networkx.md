@@ -1,3 +1,7 @@
+## [3.7.0.20261221](https://pypi.org/project/types-networkx/3.7.0.20261221/) (2026-12-21)
+
+* Update stubs for mypy 2.5.0 ([#17256](https://github.com/python/typeshed/pull/17256))
+
 ## [3.7.0.20261220](https://pypi.org/project/types-networkx/3.7.0.20261220/) (2026-12-20)
 
 * Accept custom attributes in unweighted shortest paths ([#16897](https://github.com/python/typeshed/pull/16897))

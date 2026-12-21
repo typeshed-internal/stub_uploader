@@ -1,3 +1,7 @@
+## [26.2.0.20261221](https://pypi.org/project/types-boltons/26.2.0.20261221/) (2026-12-21)
+
+* Type first and one results ([#17035](https://github.com/python/typeshed/pull/17035))
+
 ## [26.2.0.20261218](https://pypi.org/project/types-boltons/26.2.0.20261218/) (2026-12-18)
 
 * Preserve element types in unique and unique_iter ([#17219](https://github.com/python/typeshed/pull/17219))

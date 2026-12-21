@@ -1,3 +1,7 @@
+## [4.2.0.20261221](https://pypi.org/project/types-ephem/4.2.0.20261221/) (2026-12-21)
+
+* Update stubs for mypy 2.5.0 ([#17256](https://github.com/python/typeshed/pull/17256))
+
 ## [4.2.0.20261122](https://pypi.org/project/types-ephem/4.2.0.20261122/) (2026-11-22)
 
 * Replace final `FloatInt` instances ([#16887](https://github.com/python/typeshed/pull/16887))
