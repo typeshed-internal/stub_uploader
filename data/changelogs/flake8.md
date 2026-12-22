@@ -1,3 +1,7 @@
+## [7.5.0.20261222](https://pypi.org/project/types-flake8/7.5.0.20261222/) (2026-12-22)
+
+* Replace Incomplete with precise types in exceptions and application ([#17252](https://github.com/python/typeshed/pull/17252))
+
 ## [7.5.0.20261122](https://pypi.org/project/types-flake8/7.5.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))
