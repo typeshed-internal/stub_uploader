@@ -1,3 +1,14 @@
+## [312.0.0.20261223](https://pypi.org/project/types-pywin32/312.0.0.20261223/) (2026-12-23)
+
+* pywin32: Fix return types and iterators to fix all upstream `reportGeneralTypeIssues` ([#17246](https://github.com/python/typeshed/pull/17246))
+
+* `pywin32/_win32typing.pyi`: Fix types that are actually tuple aliases ([#17241](https://github.com/python/typeshed/pull/17241))
+
+    These weren't actually custom classes, but rather named aliases for tuples.
+    Using `MaybeNone` where the non-None assurance is tied to a runtime bitmask the type system can't ensure.
+
+* Add sequence methods to tuple-like structs ([#17242](https://github.com/python/typeshed/pull/17242))
+
 ## [312.0.0.20261221](https://pypi.org/project/types-pywin32/312.0.0.20261221/) (2026-12-21)
 
 * Update stubs for mypy 2.5.0 ([#17256](https://github.com/python/typeshed/pull/17256))

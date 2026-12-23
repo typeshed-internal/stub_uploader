@@ -1,3 +1,7 @@
+## [2.9.0.20261223](https://pypi.org/project/types-python-dateutil/2.9.0.20261223/) (2026-12-23)
+
+* Accept relativedelta weekdays in recurrence rules ([#17321](https://github.com/python/typeshed/pull/17321))
+
 ## [2.9.0.20261218](https://pypi.org/project/types-python-dateutil/2.9.0.20261218/) (2026-12-18)
 
 * Revert making datetime generic over tzinfo ([#17223](https://github.com/python/typeshed/pull/17223))

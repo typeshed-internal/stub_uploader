@@ -1,3 +1,11 @@
+## [26.2.0.20261223](https://pypi.org/project/types-boltons/26.2.0.20261223/) (2026-12-23)
+
+* Accept attribute names in cachedmethod ([#17269](https://github.com/python/typeshed/pull/17269))
+
+    Signed-off-by: Emmanuel Ferdman <emmanuelferdman@gmail.com>
+
+* Preserve element types in split, strip and windowed results ([#17282](https://github.com/python/typeshed/pull/17282))
+
 ## [26.2.0.20261221](https://pypi.org/project/types-boltons/26.2.0.20261221/) (2026-12-21)
 
 * Type first and one results ([#17035](https://github.com/python/typeshed/pull/17035))

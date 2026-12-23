@@ -1,3 +1,14 @@
+## [1.9.12.20261223](https://pypi.org/project/types-Authlib/1.9.12.20261223/) (2026-12-23)
+
+* Mark Authlib as obsolete since 1.10.0 ([#17290](https://github.com/python/typeshed/pull/17290))
+
+    Release: https://pypi.org/pypi/Authlib/1.10.0 \
+    Repository: https://github.com/authlib/authlib \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/Authlib \
+    Diff: https://github.com/authlib/authlib/compare/v1.9.12...v1.10.0
+
+    Co-authored-by: stubsabot <>
+
 ## [1.9.12.20261220](https://pypi.org/project/types-Authlib/1.9.12.20261220/) (2026-12-20)
 
 * Run stubtest on authlib.jose.drafts._jwe_enc_cryptodome ([#17237](https://github.com/python/typeshed/pull/17237))

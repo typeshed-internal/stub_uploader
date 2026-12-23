@@ -1,3 +1,7 @@
+## [4.3.0.20261223](https://pypi.org/project/types-channels/4.3.0.20261223/) (2026-12-23)
+
+* Replace FloatInt with proper types ([#17332](https://github.com/python/typeshed/pull/17332))
+
 ## [4.3.0.20261204](https://pypi.org/project/types-channels/4.3.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

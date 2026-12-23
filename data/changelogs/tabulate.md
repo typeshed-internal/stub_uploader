@@ -1,3 +1,7 @@
+## [0.10.0.20261223](https://pypi.org/project/types-tabulate/0.10.0.20261223/) (2026-12-23)
+
+* Accept non-string header labels ([#17033](https://github.com/python/typeshed/pull/17033))
+
 ## [0.10.0.20261217](https://pypi.org/project/types-tabulate/0.10.0.20261217/) (2026-12-17)
 
 * Accept dataclass rows and None in maxheadercolwidths ([#16821](https://github.com/python/typeshed/pull/16821))

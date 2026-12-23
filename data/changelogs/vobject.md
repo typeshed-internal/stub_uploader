@@ -1,3 +1,7 @@
+## [0.9.13.20261223](https://pypi.org/project/types-vobject/0.9.13.20261223/) (2026-12-23)
+
+* Update to ~=0.9.13 ([#17302](https://github.com/python/typeshed/pull/17302))
+
 ## [0.9.12.20261215](https://pypi.org/project/types-vobject/0.9.12.20261215/) (2026-12-15)
 
 * Update to ~=0.9.12 ([#17079](https://github.com/python/typeshed/pull/17079))

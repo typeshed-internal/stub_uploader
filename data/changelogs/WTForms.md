@@ -1,3 +1,7 @@
+## [3.3.0.20261223](https://pypi.org/project/types-WTForms/3.3.0.20261223/) (2026-12-23)
+
+* Replace FloatInt with float | int ([#17285](https://github.com/python/typeshed/pull/17285))
+
 ## [3.3.0.20261201](https://pypi.org/project/types-WTForms/3.3.0.20261201/) (2026-12-01)
 
 * Fix None defaults, translations_cache key type, and DateTimeLocalField.tz ([#16938](https://github.com/python/typeshed/pull/16938))

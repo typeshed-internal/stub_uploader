@@ -1,3 +1,7 @@
+## [2026.6.0.20261223](https://pypi.org/project/types-pytz/2026.6.0.20261223/) (2026-12-23)
+
+* Support calling country_timezones with a country code ([#17324](https://github.com/python/typeshed/pull/17324))
+
 ## [2026.6.0.20261217](https://pypi.org/project/types-pytz/2026.6.0.20261217/) (2026-12-17)
 
 * Preserve TOML comments when stubsabot updates metadata ([#17202](https://github.com/python/typeshed/pull/17202))

@@ -1,3 +1,7 @@
+## [3.5.0.20261223](https://pypi.org/project/types-pyserial/3.5.0.20261223/) (2026-12-23)
+
+* Correct the packet type passed to Packetizer.handle_packet ([#17326](https://github.com/python/typeshed/pull/17326))
+
 ## [3.5.0.20261216](https://pypi.org/project/types-pyserial/3.5.0.20261216/) (2026-12-16)
 
 * Correct list_ports.grep regexp type ([#17128](https://github.com/python/typeshed/pull/17128))

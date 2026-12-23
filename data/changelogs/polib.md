@@ -1,3 +1,9 @@
+## [1.2.0.20261223](https://pypi.org/project/types-polib/1.2.0.20261223/) (2026-12-23)
+
+* Allow setting POEntry.fuzzy ([#17308](https://github.com/python/typeshed/pull/17308))
+
+    Co-authored-by: barust-a <22856662+barust-a@users.noreply.github.com>
+
 ## [1.2.0.20261217](https://pypi.org/project/types-polib/1.2.0.20261217/) (2026-12-17)
 
 * Accept path-like objects when reading and saving catalogs ([#17152](https://github.com/python/typeshed/pull/17152))

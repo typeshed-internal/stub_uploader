@@ -240,6 +240,7 @@ types-requests-oauthlib
 types-resampy
 types-retry
 types-rfc3339-validator
+types-ruamel.yaml
 types-s2clientprotocol
 types-scp
 types-scribe

@@ -1,3 +1,7 @@
+## [7.2.2.20261223](https://pypi.org/project/types-psutil/7.2.2.20261223/) (2026-12-23)
+
+* Preserve process subtypes in wait_procs results and callbacks ([#17305](https://github.com/python/typeshed/pull/17305))
+
 ## [7.2.2.20261217](https://pypi.org/project/types-psutil/7.2.2.20261217/) (2026-12-17)
 
 * Accept supported disk_usage path inputs ([#16775](https://github.com/python/typeshed/pull/16775))

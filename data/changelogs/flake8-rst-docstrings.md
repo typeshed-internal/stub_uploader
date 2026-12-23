@@ -1,3 +1,7 @@
+## [0.4.0.20261223](https://pypi.org/project/types-flake8-rst-docstrings/0.4.0.20261223/) (2026-12-23)
+
+* flake8-rst-docstrings: Mark module-level constants as `Final` ([#17323](https://github.com/python/typeshed/pull/17323))
+
 ## 0.4.0.20260408 (2026-04-08)
 
 Use dashes instead of underscores for METADATA.toml field names ([#15614](https://github.com/python/typeshed/pull/15614))

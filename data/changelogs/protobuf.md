@@ -1,3 +1,7 @@
+## [7.37.0.20261223](https://pypi.org/project/types-protobuf/7.37.0.20261223/) (2026-12-23)
+
+* Replace FloatInt with float | int ([#17286](https://github.com/python/typeshed/pull/17286))
+
 ## [7.37.0.20261218](https://pypi.org/project/types-protobuf/7.37.0.20261218/) (2026-12-18)
 
 * Bump protobuf to ~=7.37.0 ([#17207](https://github.com/python/typeshed/pull/17207))

@@ -1,3 +1,9 @@
+## [3.1.5.20261223](https://pypi.org/project/types-openpyxl/3.1.5.20261223/) (2026-12-23)
+
+* Allow chart anchor objects as well as cell addresses ([#17266](https://github.com/python/typeshed/pull/17266))
+
+* Type the time and timedelta conversion helpers ([#17279](https://github.com/python/typeshed/pull/17279))
+
 ## [3.1.5.20261220](https://pypi.org/project/types-openpyxl/3.1.5.20261220/) (2026-12-20)
 
 * Correct read-only worksheet cell types ([#16765](https://github.com/python/typeshed/pull/16765))

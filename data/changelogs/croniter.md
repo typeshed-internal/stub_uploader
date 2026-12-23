@@ -1,3 +1,11 @@
+## [8.0.1.20261223](https://pypi.org/project/types-croniter/8.0.1.20261223/) (2026-12-23)
+
+* Require a datetime for croniter.match ([#17259](https://github.com/python/typeshed/pull/17259))
+
+    Co-authored-by: vamshi <231398015+vamshi10296@users.noreply.github.com>
+
+* Accept str hash_id in expand and is_valid ([#17271](https://github.com/python/typeshed/pull/17271))
+
 ## [8.0.1.20261222](https://pypi.org/project/types-croniter/8.0.1.20261222/) (2026-12-22)
 
 * Bump croniter to 8.0.1 ([#17275](https://github.com/python/typeshed/pull/17275))

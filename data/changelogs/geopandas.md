@@ -1,3 +1,12 @@
+## [1.2.1.20261223](https://pypi.org/project/types-geopandas/1.2.1.20261223/) (2026-12-23)
+
+* Fix GeoSeries.apply, fillna and sort_index ([#17257](https://github.com/python/typeshed/pull/17257))
+
+    The stub used the pandas-stubs versions of these methods, which don't fit
+    `GeoSeries`. `fillna` rejected geometries, `apply` rejected functions that
+    return one, and the results of `fillna` and `sort_index` had no geometry
+    methods.
+
 ## [1.2.1.20261216](https://pypi.org/project/types-geopandas/1.2.1.20261216/) (2026-12-16)
 
 * Update to 1.2.1 ([#17157](https://github.com/python/typeshed/pull/17157))

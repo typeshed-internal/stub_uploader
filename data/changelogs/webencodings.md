@@ -1,3 +1,9 @@
+## [0.6.0.20261223](https://pypi.org/project/types-webencodings/0.6.0.20261223/) (2026-12-23)
+
+* Correct the streaming encoder and decoder types ([#17258](https://github.com/python/typeshed/pull/17258))
+
+    Co-authored-by: vamshi <231398015+vamshi10296@users.noreply.github.com>
+
 ## [0.6.0.20261104](https://pypi.org/project/types-webencodings/0.6.0.20261104/) (2026-11-04)
 
 * Use ReadableBuffer for single-byte codec decode input ([#16683](https://github.com/python/typeshed/pull/16683))

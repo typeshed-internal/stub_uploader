@@ -1,3 +1,7 @@
+## [6.4.0.20261223](https://pypi.org/project/types-bleach/6.4.0.20261223/) (2026-12-23)
+
+* Include the _text key in linkify callback attributes ([#17328](https://github.com/python/typeshed/pull/17328))
+
 ## [6.4.0.20260728](https://pypi.org/project/types-bleach/6.4.0.20260728/) (2026-07-28)
 
 * Use optional-dependencies for third-party packages ([#16089](https://github.com/python/typeshed/pull/16089))

@@ -1,3 +1,7 @@
+## [1.5.0.20261223](https://pypi.org/project/types-dateparser/1.5.0.20261223/) (2026-12-23)
+
+* Replace FloatInt with proper types ([#17334](https://github.com/python/typeshed/pull/17334))
+
 ## [1.5.0.20261220](https://pypi.org/project/types-dateparser/1.5.0.20261220/) (2026-12-20)
 
 * Update to 1.5.* ([#16741](https://github.com/python/typeshed/pull/16741))

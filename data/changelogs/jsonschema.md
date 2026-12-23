@@ -1,3 +1,11 @@
+## [4.26.0.20261223](https://pypi.org/project/types-jsonschema/4.26.0.20261223/) (2026-12-23)
+
+* Type validator errors and checkers ([#17284](https://github.com/python/typeshed/pull/17284))
+
+* Account for array indices when iterating over ErrorTree ([#17283](https://github.com/python/typeshed/pull/17283))
+
+* Preserve the validator class passed to validates ([#17327](https://github.com/python/typeshed/pull/17327))
+
 ## [4.26.0.20261220](https://pypi.org/project/types-jsonschema/4.26.0.20261220/) (2026-12-20)
 
 * Annotate keyword validators as returning iterators ([#16722](https://github.com/python/typeshed/pull/16722))

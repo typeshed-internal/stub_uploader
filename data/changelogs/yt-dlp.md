@@ -1,3 +1,11 @@
+## [2026.12.12.20261223](https://pypi.org/project/types-yt-dlp/2026.12.12.20261223/) (2026-12-23)
+
+* Fix return type of time_seconds ([#17331](https://github.com/python/typeshed/pull/17331))
+
+* Replace FloatInt with proper types ([#17287](https://github.com/python/typeshed/pull/17287))
+
+* Accept path-like filenames in FileCookieJar.save, load and revert ([#17276](https://github.com/python/typeshed/pull/17276))
+
 ## [2026.12.12.20261218](https://pypi.org/project/types-yt-dlp/2026.12.12.20261218/) (2026-12-18)
 
 * Fix types of number parsing and formatting helpers ([#16947](https://github.com/python/typeshed/pull/16947))

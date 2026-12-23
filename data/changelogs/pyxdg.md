@@ -1,3 +1,7 @@
+## [0.28.0.20261223](https://pypi.org/project/types-pyxdg/0.28.0.20261223/) (2026-12-23)
+
+* Replace FloatInt with float ([#17333](https://github.com/python/typeshed/pull/17333))
+
 ## [0.28.0.20261215](https://pypi.org/project/types-pyxdg/0.28.0.20261215/) (2026-12-15)
 
 * Menu and icon lookups can return None ([#16881](https://github.com/python/typeshed/pull/16881))

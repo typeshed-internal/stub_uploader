@@ -1,3 +1,7 @@
+## [6.0.12.20261223](https://pypi.org/project/types-PyYAML/6.0.12.20261223/) (2026-12-23)
+
+* Correct Composer.compose_node type signature ([#17303](https://github.com/python/typeshed/pull/17303))
+
 ## [6.0.12.20261220](https://pypi.org/project/types-PyYAML/6.0.12.20261220/) (2026-12-20)
 
 * Complete event emission and serialization types ([#16774](https://github.com/python/typeshed/pull/16774))

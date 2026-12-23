@@ -1,3 +1,7 @@
+## [2.2.0.20261223](https://pypi.org/project/types-shapely/2.2.0.20261223/) (2026-12-23)
+
+* Substitute NDArray by types with precise shape ([#17253](https://github.com/python/typeshed/pull/17253))
+
 ## [2.2.0.20261204](https://pypi.org/project/types-shapely/2.2.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))
