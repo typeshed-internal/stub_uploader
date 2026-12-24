@@ -1,3 +1,7 @@
+## [1.5.2.20261224](https://pypi.org/project/types-rasterio/1.5.2.20261224/) (2026-12-24)
+
+* Enforce order of `float | int` ([#17379](https://github.com/python/typeshed/pull/17379))
+
 ## [1.5.2.20261217](https://pypi.org/project/types-rasterio/1.5.2.20261217/) (2026-12-17)
 
 * Convert `FloatInt` to `float | int` ([#17179](https://github.com/python/typeshed/pull/17179))

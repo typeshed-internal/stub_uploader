@@ -1,3 +1,7 @@
+## [2.9.21.20261224](https://pypi.org/project/types-psycopg2/2.9.21.20261224/) (2026-12-24)
+
+* Add types to extras cursor execute and callproc methods ([#17248](https://github.com/python/typeshed/pull/17248))
+
 ## [2.9.21.20261206](https://pypi.org/project/types-psycopg2/2.9.21.20261206/) (2026-12-06)
 
 * Replace Incomplete with precise types in _psycopg ([#17012](https://github.com/python/typeshed/pull/17012))

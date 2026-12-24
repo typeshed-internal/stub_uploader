@@ -1,3 +1,7 @@
+## [2.2.0.20261224](https://pypi.org/project/types-shapely/2.2.0.20261224/) (2026-12-24)
+
+* Add shape-specific BaseGeometry overloads ([#17261](https://github.com/python/typeshed/pull/17261))
+
 ## [2.2.0.20261223](https://pypi.org/project/types-shapely/2.2.0.20261223/) (2026-12-23)
 
 * Substitute NDArray by types with precise shape ([#17253](https://github.com/python/typeshed/pull/17253))

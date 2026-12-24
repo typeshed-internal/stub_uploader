@@ -1,3 +1,7 @@
+## [4.26.0.20261224](https://pypi.org/project/types-jsonschema/4.26.0.20261224/) (2026-12-24)
+
+* Enforce order of `float | int` ([#17378](https://github.com/python/typeshed/pull/17378))
+
 ## [4.26.0.20261223](https://pypi.org/project/types-jsonschema/4.26.0.20261223/) (2026-12-23)
 
 * Type validator errors and checkers ([#17284](https://github.com/python/typeshed/pull/17284))

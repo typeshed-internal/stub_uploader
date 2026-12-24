@@ -1,3 +1,7 @@
+## [0.11.0.20261224](https://pypi.org/project/types-parsimonious/0.11.0.20261224/) (2026-12-24)
+
+* Replace FloatInt with float | int ([#17399](https://github.com/python/typeshed/pull/17399))
+
 ## [0.11.0.20261220](https://pypi.org/project/types-parsimonious/0.11.0.20261220/) (2026-12-20)
 
 * Refine default_rule, grammar, and generic_visit types ([#16772](https://github.com/python/typeshed/pull/16772))

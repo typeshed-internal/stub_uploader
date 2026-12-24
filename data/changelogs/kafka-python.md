@@ -1,3 +1,7 @@
+## [3.0.13.20261224](https://pypi.org/project/types-kafka-python/3.0.13.20261224/) (2026-12-24)
+
+* Enforce order of `float | int` ([#17383](https://github.com/python/typeshed/pull/17383))
+
 ## [3.0.13.20261220](https://pypi.org/project/types-kafka-python/3.0.13.20261220/) (2026-12-20)
 
 * Replace FloatInt with proper types ([#17191](https://github.com/python/typeshed/pull/17191))

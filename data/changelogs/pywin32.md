@@ -1,3 +1,7 @@
+## [312.0.0.20261224](https://pypi.org/project/types-pywin32/312.0.0.20261224/) (2026-12-24)
+
+* Complete `pywintypes` and move types actually owned by and defined there ([#17296](https://github.com/python/typeshed/pull/17296))
+
 ## [312.0.0.20261223](https://pypi.org/project/types-pywin32/312.0.0.20261223/) (2026-12-23)
 
 * pywin32: Fix return types and iterators to fix all upstream `reportGeneralTypeIssues` ([#17246](https://github.com/python/typeshed/pull/17246))

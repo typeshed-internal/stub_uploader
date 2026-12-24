@@ -1,3 +1,7 @@
+## [27.0.1.20261224](https://pypi.org/project/types-gunicorn/27.0.1.20261224/) (2026-12-24)
+
+* Correct return types that do not match the implementation ([#17351](https://github.com/python/typeshed/pull/17351))
+
 ## [27.0.1.20261220](https://pypi.org/project/types-gunicorn/27.0.1.20261220/) (2026-12-20)
 
 * Type dirty app registries ([#17204](https://github.com/python/typeshed/pull/17204))

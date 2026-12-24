@@ -1,3 +1,7 @@
+## [7.49.1.20261224](https://pypi.org/project/types-pycurl/7.49.1.20261224/) (2026-12-24)
+
+* replace `...` for `Final` ([#17347](https://github.com/python/typeshed/pull/17347))
+
 ## [7.49.1.20261216](https://pypi.org/project/types-pycurl/7.49.1.20261216/) (2026-12-16)
 
 * Bump pycurl to 7.49.1 ([#17140](https://github.com/python/typeshed/pull/17140))
