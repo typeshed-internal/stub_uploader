@@ -1,3 +1,7 @@
+## [4.1.0.20261226](https://pypi.org/project/types-pyflakes/4.1.0.20261226/) (2026-12-26)
+
+* Add `Final` annotation to `VALID_CONVERSIONS` ([#17460](https://github.com/python/typeshed/pull/17460))
+
 ## [4.1.0.20261218](https://pypi.org/project/types-pyflakes/4.1.0.20261218/) (2026-12-18)
 
 * Bump pyflakes to 4.1.* ([#17209](https://github.com/python/typeshed/pull/17209))

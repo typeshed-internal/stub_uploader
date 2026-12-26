@@ -1,3 +1,7 @@
+## [2.31.0.20261226](https://pypi.org/project/types-hdbcli/2.31.0.20261226/) (2026-12-26)
+
+* Replace FloatInt with float | int ([#17471](https://github.com/python/typeshed/pull/17471))
+
 ## [2.31.0.20261216](https://pypi.org/project/types-hdbcli/2.31.0.20261216/) (2026-12-16)
 
 * Bump hdbcli to 2.31.* ([#17183](https://github.com/python/typeshed/pull/17183))

@@ -1,3 +1,11 @@
+## [4.70.0.20261226](https://pypi.org/project/types-tqdm/4.70.0.20261226/) (2026-12-26)
+
+* Correct the increment type for tqdm.update() ([#16937](https://github.com/python/typeshed/pull/16937))
+
+* Fixed TMonitor types ([#17298](https://github.com/python/typeshed/pull/17298))
+
+* Fix return type of tqdm.refresh ([#17363](https://github.com/python/typeshed/pull/17363))
+
 ## [4.70.0.20261217](https://pypi.org/project/types-tqdm/4.70.0.20261217/) (2026-12-17)
 
 * Include exceptions in asyncio gather result types ([#16858](https://github.com/python/typeshed/pull/16858))

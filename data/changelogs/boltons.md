@@ -1,3 +1,7 @@
+## [26.2.0.20261226](https://pypi.org/project/types-boltons/26.2.0.20261226/) (2026-12-26)
+
+* Fix the return type of unwrap_text when ending is None ([#17389](https://github.com/python/typeshed/pull/17389))
+
 ## [26.2.0.20261223](https://pypi.org/project/types-boltons/26.2.0.20261223/) (2026-12-23)
 
 * Accept attribute names in cachedmethod ([#17269](https://github.com/python/typeshed/pull/17269))

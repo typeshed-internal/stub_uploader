@@ -1,3 +1,9 @@
+## [5.1.0.20261226](https://pypi.org/project/types-paramiko/5.1.0.20261226/) (2026-12-26)
+
+* Accept a list of key files in SSHClient.connect ([#17402](https://github.com/python/typeshed/pull/17402))
+
+    Co-authored-by: barust-a <22856662+barust-a@users.noreply.github.com>
+
 ## [5.1.0.20261125](https://pypi.org/project/types-paramiko/5.1.0.20261125/) (2026-11-25)
 
 * Reexport `ServiceRequestingTransport` from top-level ([#16899](https://github.com/python/typeshed/pull/16899))

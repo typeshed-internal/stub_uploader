@@ -1,3 +1,7 @@
+## [3.0.13.20261226](https://pypi.org/project/types-kafka-python/3.0.13.20261226/) (2026-12-26)
+
+* Type default record batch iteration and nullable payloads ([#17424](https://github.com/python/typeshed/pull/17424))
+
 ## [3.0.13.20261224](https://pypi.org/project/types-kafka-python/3.0.13.20261224/) (2026-12-24)
 
 * Enforce order of `float | int` ([#17383](https://github.com/python/typeshed/pull/17383))

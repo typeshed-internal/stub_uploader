@@ -1,3 +1,7 @@
+## [1.1.1.20261226](https://pypi.org/project/types-xmltodict/1.1.1.20261226/) (2026-12-26)
+
+* Add the bytes_errors argument of unparse ([#17335](https://github.com/python/typeshed/pull/17335))
+
 ## [1.1.1.20261220](https://pypi.org/project/types-xmltodict/1.1.1.20261220/) (2026-12-20)
 
 * Account for streaming in the return type of parse ([#17251](https://github.com/python/typeshed/pull/17251))

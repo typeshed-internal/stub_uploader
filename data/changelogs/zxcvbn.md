@@ -1,3 +1,7 @@
+## [4.5.0.20261226](https://pypi.org/project/types-zxcvbn/4.5.0.20261226/) (2026-12-26)
+
+* get_match_feedback can return None ([#17361](https://github.com/python/typeshed/pull/17361))
+
 ## [4.5.0.20261204](https://pypi.org/project/types-zxcvbn/4.5.0.20261204/) (2026-12-04)
 
 * Replace FloatInt with proper types ([#16975](https://github.com/python/typeshed/pull/16975))

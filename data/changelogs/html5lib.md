@@ -1,3 +1,9 @@
+## [1.1.11.20261226](https://pypi.org/project/types-html5lib/1.1.11.20261226/) (2026-12-26)
+
+* Infer document and fragment types for the DOM and ElementTree builders ([#17417](https://github.com/python/typeshed/pull/17417))
+
+* Fix return types of generator functions ([#17364](https://github.com/python/typeshed/pull/17364))
+
 ## [1.1.11.20261218](https://pypi.org/project/types-html5lib/1.1.11.20261218/) (2026-12-18)
 
 * Type HTMLParser's tree, errors, log and innerHTML, and the serializer's errors ([#17212](https://github.com/python/typeshed/pull/17212))

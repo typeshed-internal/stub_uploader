@@ -1,3 +1,7 @@
+## [0.3.0.20261226](https://pypi.org/project/types-lunardate/0.3.0.20261226/) (2026-12-26)
+
+* Fix return type of day_to_lunar_date ([#17360](https://github.com/python/typeshed/pull/17360))
+
 ## [0.3.0.20260720](https://pypi.org/project/types-lunardate/0.3.0.20260720/) (2026-07-20)
 
 * Update to 0.3.* ([#16032](https://github.com/python/typeshed/pull/16032))

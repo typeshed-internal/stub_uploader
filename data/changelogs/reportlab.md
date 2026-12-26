@@ -1,3 +1,11 @@
+## [5.1.3.20261226](https://pypi.org/project/types-reportlab/5.1.3.20261226/) (2026-12-26)
+
+* Resolve the TODO for `ShadowStyle.dx` and `ShadowStyle.dy` ([#17396](https://github.com/python/typeshed/pull/17396))
+
+* Fix return type of TTFOpenFile ([#17481](https://github.com/python/typeshed/pull/17481))
+
+* Accept a list or tuple in Canvas.setKeywords ([#17490](https://github.com/python/typeshed/pull/17490))
+
 ## [5.1.3.20261221](https://pypi.org/project/types-reportlab/5.1.3.20261221/) (2026-12-21)
 
 * reportlab: Allow toColorOrNone(None) without an explicit default ([#17110](https://github.com/python/typeshed/pull/17110))

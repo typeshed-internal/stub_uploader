@@ -1,3 +1,7 @@
+## [1.0.2.20261226](https://pypi.org/project/types-whatthepatch/1.0.2.20261226/) (2026-12-26)
+
+* apply_diff() returns a tuple when use_patch=True ([#17317](https://github.com/python/typeshed/pull/17317))
+
 ## 1.0.2.20260519 (2026-05-19)
 
 [whatthepatch] Fix `Change.line` type ([#15796](https://github.com/python/typeshed/pull/15796))

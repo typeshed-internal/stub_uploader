@@ -1,3 +1,13 @@
+## [4.0.1.20261226](https://pypi.org/project/types-oauthlib/4.0.1.20261226/) (2026-12-26)
+
+* Annotate oauth1.rfc5849 errors and base endpoints ([#17416](https://github.com/python/typeshed/pull/17416))
+
+* Fix callable types in device authorization endpoints ([#17403](https://github.com/python/typeshed/pull/17403))
+
+* Allow None from RequestValidator.get_code_challenge ([#17480](https://github.com/python/typeshed/pull/17480))
+
+* Replace FloatInt with float | int ([#17455](https://github.com/python/typeshed/pull/17455))
+
 ## [4.0.1.20261217](https://pypi.org/project/types-oauthlib/4.0.1.20261217/) (2026-12-17)
 
 * Bump oauthlib to 4.0.1 ([#16679](https://github.com/python/typeshed/pull/16679))

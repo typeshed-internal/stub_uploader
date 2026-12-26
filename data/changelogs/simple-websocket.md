@@ -1,3 +1,9 @@
+## [1.1.0.20261226](https://pypi.org/project/types-simple-websocket/1.1.0.20261226/) (2026-12-26)
+
+* Mark simple-websocket as obsolete since 1.3.1 ([#17292](https://github.com/python/typeshed/pull/17292))
+
+    Co-authored-by: stubsabot <>
+
 ## [1.1.0.20261204](https://pypi.org/project/types-simple-websocket/1.1.0.20261204/) (2026-12-04)
 
 * Replace FloatInt with float | int ([#16977](https://github.com/python/typeshed/pull/16977))

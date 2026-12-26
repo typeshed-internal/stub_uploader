@@ -1,3 +1,7 @@
+## [3.0.1.20261226](https://pypi.org/project/types-waitress/3.0.1.20261226/) (2026-12-26)
+
+* Fix return type of runner.run ([#17357](https://github.com/python/typeshed/pull/17357))
+
 ## [3.0.1.20261202](https://pypi.org/project/types-waitress/3.0.1.20261202/) (2026-12-02)
 
 * Replace FloatInt with proper types ([#16952](https://github.com/python/typeshed/pull/16952))

@@ -1,3 +1,7 @@
+## [3.4.0.20261226](https://pypi.org/project/types-python-crontab/3.4.0.20261226/) (2026-12-26)
+
+* Fix iteration over cron logs ([#17366](https://github.com/python/typeshed/pull/17366))
+
 ## [3.4.0.20261220](https://pypi.org/project/types-python-crontab/3.4.0.20261220/) (2026-12-20)
 
 * Correct CronTab collection and environment types ([#16759](https://github.com/python/typeshed/pull/16759))

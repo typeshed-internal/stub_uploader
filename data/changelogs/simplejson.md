@@ -1,3 +1,7 @@
+## [4.3.0.20261226](https://pypi.org/project/types-simplejson/4.3.0.20261226/) (2026-12-26)
+
+* Fix JSONDecodeError and iterencode stubs ([#17464](https://github.com/python/typeshed/pull/17464))
+
 ## [4.3.0.20261217](https://pypi.org/project/types-simplejson/4.3.0.20261217/) (2026-12-17)
 
 * Accept bytes in JSONDecoder.decode ([#17197](https://github.com/python/typeshed/pull/17197))

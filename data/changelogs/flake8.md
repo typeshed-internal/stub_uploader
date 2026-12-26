@@ -1,3 +1,7 @@
+## [7.5.0.20261226](https://pypi.org/project/types-flake8/7.5.0.20261226/) (2026-12-26)
+
+* Type FileProcessor attributes used by plugins ([#17340](https://github.com/python/typeshed/pull/17340))
+
 ## [7.5.0.20261222](https://pypi.org/project/types-flake8/7.5.0.20261222/) (2026-12-22)
 
 * Replace Incomplete with precise types in exceptions and application ([#17252](https://github.com/python/typeshed/pull/17252))

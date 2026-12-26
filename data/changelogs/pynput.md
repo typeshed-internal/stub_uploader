@@ -1,3 +1,7 @@
+## [1.8.1.20261226](https://pypi.org/project/types-pynput/1.8.1.20261226/) (2026-12-26)
+
+* Fix types of `HotKey`, `KeyCode` and `Controller.modifiers` ([#17318](https://github.com/python/typeshed/pull/17318))
+
 ## [1.8.1.20261205](https://pypi.org/project/types-pynput/1.8.1.20261205/) (2026-12-05)
 
 * Replace FloatInt with float | int ([#16987](https://github.com/python/typeshed/pull/16987))

@@ -1,3 +1,7 @@
+## [0.9.13.20261226](https://pypi.org/project/types-vobject/0.9.13.20261226/) (2026-12-26)
+
+* Replace FloatInt with float | int ([#17473](https://github.com/python/typeshed/pull/17473))
+
 ## [0.9.13.20261223](https://pypi.org/project/types-vobject/0.9.13.20261223/) (2026-12-23)
 
 * Update to ~=0.9.13 ([#17302](https://github.com/python/typeshed/pull/17302))

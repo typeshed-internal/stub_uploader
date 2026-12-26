@@ -1,3 +1,7 @@
+## [2.0.0.20261226](https://pypi.org/project/types-pycocotools/2.0.0.20261226/) (2026-12-26)
+
+* evaluateImg can return None ([#17358](https://github.com/python/typeshed/pull/17358))
+
 ## [2.0.0.20261206](https://pypi.org/project/types-pycocotools/2.0.0.20261206/) (2026-12-06)
 
 * Replace FloatInt with float | int ([#17005](https://github.com/python/typeshed/pull/17005))

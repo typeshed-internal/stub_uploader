@@ -1,3 +1,7 @@
+## [6.4.0.20261226](https://pypi.org/project/types-bleach/6.4.0.20261226/) (2026-12-26)
+
+* Correct html5lib shim types ([#17441](https://github.com/python/typeshed/pull/17441))
+
 ## [6.4.0.20261223](https://pypi.org/project/types-bleach/6.4.0.20261223/) (2026-12-23)
 
 * Include the _text key in linkify callback attributes ([#17328](https://github.com/python/typeshed/pull/17328))

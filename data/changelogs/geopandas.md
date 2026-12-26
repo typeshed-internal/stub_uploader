@@ -1,3 +1,7 @@
+## [1.2.1.20261226](https://pypi.org/project/types-geopandas/1.2.1.20261226/) (2026-12-26)
+
+* Re-export geocode, reverse_geocode and make_grid from the top level ([#17450](https://github.com/python/typeshed/pull/17450))
+
 ## [1.2.1.20261223](https://pypi.org/project/types-geopandas/1.2.1.20261223/) (2026-12-23)
 
 * Fix GeoSeries.apply, fillna and sort_index ([#17257](https://github.com/python/typeshed/pull/17257))

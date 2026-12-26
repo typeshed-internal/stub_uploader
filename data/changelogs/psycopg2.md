@@ -1,3 +1,7 @@
+## [2.9.21.20261226](https://pypi.org/project/types-psycopg2/2.9.21.20261226/) (2026-12-26)
+
+* Make Xid.from_string a static method ([#17382](https://github.com/python/typeshed/pull/17382))
+
 ## [2.9.21.20261224](https://pypi.org/project/types-psycopg2/2.9.21.20261224/) (2026-12-24)
 
 * Add types to extras cursor execute and callproc methods ([#17248](https://github.com/python/typeshed/pull/17248))

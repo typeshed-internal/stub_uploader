@@ -1,3 +1,9 @@
+## [4.13.0.20261226](https://pypi.org/project/types-antlr4-python3-runtime/4.13.0.20261226/) (2026-12-26)
+
+* Type IntervalSet iteration, indexing and set operations ([#17422](https://github.com/python/typeshed/pull/17422))
+
+* Allow visitors to return values ([#17390](https://github.com/python/typeshed/pull/17390))
+
 ## [4.13.0.20260807](https://pypi.org/project/types-antlr4-python3-runtime/4.13.0.20260807/) (2026-08-07)
 
 * Run Pyrefly on typeshed stubs in CI ([#16155](https://github.com/python/typeshed/pull/16155))

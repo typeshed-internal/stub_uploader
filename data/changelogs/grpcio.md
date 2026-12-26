@@ -1,3 +1,7 @@
+## [1.86.1.20261226](https://pypi.org/project/types-grpcio/1.86.1.20261226/) (2026-12-26)
+
+* Replace FloatInt with float | int ([#17475](https://github.com/python/typeshed/pull/17475))
+
 ## [1.86.1.20261217](https://pypi.org/project/types-grpcio/1.86.1.20261217/) (2026-12-17)
 
 * Bump grpcio to ~=1.86.1 ([#16926](https://github.com/python/typeshed/pull/16926))

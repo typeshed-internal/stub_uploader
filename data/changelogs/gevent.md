@@ -1,3 +1,9 @@
+## [26.9.0.20261226](https://pypi.org/project/types-gevent/26.9.0.20261226/) (2026-12-26)
+
+* Allow None in return types of do_read and monitor_blocking ([#17485](https://github.com/python/typeshed/pull/17485))
+
+* Fix return type of format_run_info ([#17392](https://github.com/python/typeshed/pull/17392))
+
 ## [26.9.0.20261220](https://pypi.org/project/types-gevent/26.9.0.20261220/) (2026-12-20)
 
 * Add `__all__` to `gevent.subprocess` ([#17085](https://github.com/python/typeshed/pull/17085))

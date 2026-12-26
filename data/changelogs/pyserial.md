@@ -1,3 +1,7 @@
+## [3.5.0.20261226](https://pypi.org/project/types-pyserial/3.5.0.20261226/) (2026-12-26)
+
+* Type the documented iterbytes and to_bytes helpers ([#17372](https://github.com/python/typeshed/pull/17372))
+
 ## [3.5.0.20261223](https://pypi.org/project/types-pyserial/3.5.0.20261223/) (2026-12-23)
 
 * Correct the packet type passed to Packetizer.handle_packet ([#17326](https://github.com/python/typeshed/pull/17326))

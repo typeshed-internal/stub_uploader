@@ -1,3 +1,11 @@
+## [3.3.0.20261226](https://pypi.org/project/types-WTForms/3.3.0.20261226/) (2026-12-26)
+
+* Add `Choice` to `DataListChoice.from_input` ([#17458](https://github.com/python/typeshed/pull/17458))
+
+* Make RangeInput inherit from NumberInput ([#17341](https://github.com/python/typeshed/pull/17341))
+
+* Fix `enum_datalist` return type ([#17457](https://github.com/python/typeshed/pull/17457))
+
 ## [3.3.0.20261223](https://pypi.org/project/types-WTForms/3.3.0.20261223/) (2026-12-23)
 
 * Replace FloatInt with float | int ([#17285](https://github.com/python/typeshed/pull/17285))

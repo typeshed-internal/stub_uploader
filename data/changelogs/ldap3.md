@@ -1,3 +1,7 @@
+## [2.9.13.20261226](https://pypi.org/project/types-ldap3/2.9.13.20261226/) (2026-12-26)
+
+* Replace FloatInt with float | int ([#17440](https://github.com/python/typeshed/pull/17440))
+
 ## [2.9.13.20261220](https://pypi.org/project/types-ldap3/2.9.13.20261220/) (2026-12-20)
 
 * Annotate Connection operations and helper functions ([#17221](https://github.com/python/typeshed/pull/17221))

@@ -1,3 +1,9 @@
+## [0.7.0.20261226](https://pypi.org/project/types-defusedxml/0.7.0.20261226/) (2026-12-26)
+
+* Type default iterparse elements and accept event iterables ([#17380](https://github.com/python/typeshed/pull/17380))
+
+* Accept readable buffers in Expat-backed DOM parsers ([#17277](https://github.com/python/typeshed/pull/17277))
+
 ## 0.7.0.20260504 (2026-05-04)
 
 Fix return type of ElementTree.iterparse() ([#14213](https://github.com/python/typeshed/pull/14213))

@@ -1,3 +1,7 @@
+## [1.2.4.20261226](https://pypi.org/project/types-PyMySQL/1.2.4.20261226/) (2026-12-26)
+
+* add attrs ([#17395](https://github.com/python/typeshed/pull/17395))
+
 ## [1.2.4.20261216](https://pypi.org/project/types-PyMySQL/1.2.4.20261216/) (2026-12-16)
 
 * Accept bytearray and date fallbacks in temporal converters ([#16896](https://github.com/python/typeshed/pull/16896))

@@ -1,3 +1,7 @@
+## [4.9.0.20261226](https://pypi.org/project/types-pexpect/4.9.0.20261226/) (2026-12-26)
+
+* Preserve the spawn subclass and line type in with blocks and iteration ([#17423](https://github.com/python/typeshed/pull/17423))
+
 ## [4.9.0.20261205](https://pypi.org/project/types-pexpect/4.9.0.20261205/) (2026-12-05)
 
 * Replace FloatInt with float | int ([#16996](https://github.com/python/typeshed/pull/16996))

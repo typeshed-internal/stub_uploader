@@ -1,3 +1,7 @@
+## [1.5.1.20261226](https://pypi.org/project/types-tinycss2/1.5.1.20261226/) (2026-12-26)
+
+* Preserve CSS rule types when parsing bytes ([#17414](https://github.com/python/typeshed/pull/17414))
+
 ## [1.5.1.20261220](https://pypi.org/project/types-tinycss2/1.5.1.20261220/) (2026-12-20)
 
 * Accept single tokens in parse_color ([#17224](https://github.com/python/typeshed/pull/17224))

@@ -1,3 +1,7 @@
+## [4.1.0.20261226](https://pypi.org/project/types-Flask-Migrate/4.1.0.20261226/) (2026-12-26)
+
+* Accept path-like directories in Migrate ([#17337](https://github.com/python/typeshed/pull/17337))
+
 ## 4.1.0.20260508 (2026-05-08)
 
 Import some items from typing instead of typing_extensions ([#15711](https://github.com/python/typeshed/pull/15711))

@@ -1,3 +1,7 @@
+## [2.0.0.20261226](https://pypi.org/project/types-dockerfile-parse/2.0.0.20261226/) (2026-12-26)
+
+* DockerfileParser fileobj is a binary file ([#17339](https://github.com/python/typeshed/pull/17339))
+
 ## 2.0.0.20260508 (2026-05-08)
 
 Import some items from typing instead of typing_extensions ([#15711](https://github.com/python/typeshed/pull/15711))

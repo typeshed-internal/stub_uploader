@@ -1,3 +1,7 @@
+## [8.3.0.20261226](https://pypi.org/project/types-qrcode/8.3.0.20261226/) (2026-12-26)
+
+* Use `Final` instead of `Final[int]` ([#17336](https://github.com/python/typeshed/pull/17336))
+
 ## [8.3.0.20261218](https://pypi.org/project/types-qrcode/8.3.0.20261218/) (2026-12-18)
 
 * Reflect cache invalidation in QRCode.data_cache ([#17218](https://github.com/python/typeshed/pull/17218))

@@ -1,3 +1,7 @@
+## [6.0.12.20261226](https://pypi.org/project/types-PyYAML/6.0.12.20261226/) (2026-12-26)
+
+* Support fallback representers registered with None ([#17369](https://github.com/python/typeshed/pull/17369))
+
 ## [6.0.12.20261223](https://pypi.org/project/types-PyYAML/6.0.12.20261223/) (2026-12-23)
 
 * Correct Composer.compose_node type signature ([#17303](https://github.com/python/typeshed/pull/17303))

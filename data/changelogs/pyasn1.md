@@ -1,3 +1,7 @@
+## [0.6.0.20261226](https://pypi.org/project/types-pyasn1/0.6.0.20261226/) (2026-12-26)
+
+* Type cached stream reads and support writable decoder positions ([#17419](https://github.com/python/typeshed/pull/17419))
+
 ## [0.6.0.20261220](https://pypi.org/project/types-pyasn1/0.6.0.20261220/) (2026-12-20)
 
 * Add return type annotations for `pyasn1.codecs.ber.encode` ([#16589](https://github.com/python/typeshed/pull/16589))

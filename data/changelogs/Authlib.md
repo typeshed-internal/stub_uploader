@@ -1,3 +1,7 @@
+## [1.9.12.20261226](https://pypi.org/project/types-Authlib/1.9.12.20261226/) (2026-12-26)
+
+* AsyncOpenIDMixin.parse_id_token can return None ([#17359](https://github.com/python/typeshed/pull/17359))
+
 ## [1.9.12.20261223](https://pypi.org/project/types-Authlib/1.9.12.20261223/) (2026-12-23)
 
 * Mark Authlib as obsolete since 1.10.0 ([#17290](https://github.com/python/typeshed/pull/17290))

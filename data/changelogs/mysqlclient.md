@@ -1,3 +1,7 @@
+## [2.3.0.20261226](https://pypi.org/project/types-mysqlclient/2.3.0.20261226/) (2026-12-26)
+
+* Replace FloatInt with float | int ([#17466](https://github.com/python/typeshed/pull/17466))
+
 ## [2.3.0.20261220](https://pypi.org/project/types-mysqlclient/2.3.0.20261220/) (2026-12-20)
 
 * Annotate cursor result metadata ([#16917](https://github.com/python/typeshed/pull/16917))

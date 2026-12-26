@@ -1,3 +1,7 @@
+## [2.7.0.20261226](https://pypi.org/project/types-google-cloud-ndb/2.7.0.20261226/) (2026-12-26)
+
+* Fix return type of Options.items ([#17365](https://github.com/python/typeshed/pull/17365))
+
 ## [2.7.0.20261218](https://pypi.org/project/types-google-cloud-ndb/2.7.0.20261218/) (2026-12-18)
 
 * Bump google-cloud-ndb to 2.7.* ([#17205](https://github.com/python/typeshed/pull/17205))

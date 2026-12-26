@@ -1,3 +1,7 @@
+## [0.10.8.20261226](https://pypi.org/project/types-toml/0.10.8.20261226/) (2026-12-26)
+
+* Infer the result of load and loads from an explicit decoder ([#17415](https://github.com/python/typeshed/pull/17415))
+
 ## 0.10.8.20260518 (2026-05-18)
 
 Upgrade black to 26.5.0 ([#15801](https://github.com/python/typeshed/pull/15801))
