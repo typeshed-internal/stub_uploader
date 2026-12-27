@@ -1,3 +1,9 @@
+## [1.11.0.20261227](https://pypi.org/project/types-pyperclip/1.11.0.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
 ## [1.11.0.20261216](https://pypi.org/project/types-pyperclip/1.11.0.20261216/) (2026-12-16)
 
 * Accept numeric inputs in clipboard copy functions ([#17111](https://github.com/python/typeshed/pull/17111))

@@ -1,3 +1,9 @@
+## [3.1.5.20261227](https://pypi.org/project/types-openpyxl/3.1.5.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
 ## [3.1.5.20261223](https://pypi.org/project/types-openpyxl/3.1.5.20261223/) (2026-12-23)
 
 * Allow chart anchor objects as well as cell addresses ([#17266](https://github.com/python/typeshed/pull/17266))

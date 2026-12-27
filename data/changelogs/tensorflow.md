@@ -1,3 +1,13 @@
+## [2.22.0.20261227](https://pypi.org/project/types-tensorflow/2.22.0.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
+* Remove flake8-pyi `Y015` linter rule ([#17443](https://github.com/python/typeshed/pull/17443))
+
+    Co-authored-by: pre-commit-ci[bot] <66853113+pre-commit-ci[bot]@users.noreply.github.com>
+
 ## [2.22.0.20261218](https://pypi.org/project/types-tensorflow/2.22.0.20261218/) (2026-12-18)
 
 * Bump tensorflow to ~=2.22.0 ([#17211](https://github.com/python/typeshed/pull/17211))

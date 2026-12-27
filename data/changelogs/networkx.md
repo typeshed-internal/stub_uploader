@@ -1,3 +1,9 @@
+## [3.7.0.20261227](https://pypi.org/project/types-networkx/3.7.0.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
 ## [3.7.0.20261221](https://pypi.org/project/types-networkx/3.7.0.20261221/) (2026-12-21)
 
 * Update stubs for mypy 2.5.0 ([#17256](https://github.com/python/typeshed/pull/17256))

@@ -1,3 +1,9 @@
+## [3.5.0.20261227](https://pypi.org/project/types-pyserial/3.5.0.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
 ## [3.5.0.20261226](https://pypi.org/project/types-pyserial/3.5.0.20261226/) (2026-12-26)
 
 * Type the documented iterbytes and to_bytes helpers ([#17372](https://github.com/python/typeshed/pull/17372))

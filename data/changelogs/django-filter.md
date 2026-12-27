@@ -1,3 +1,7 @@
+## [26.2.0.20261227](https://pypi.org/project/types-django-filter/26.2.0.20261227/) (2026-12-27)
+
+* Enforce new flake8-pyi rules for `Final` ([#17504](https://github.com/python/typeshed/pull/17504))
+
 ## [26.2.0.20261220](https://pypi.org/project/types-django-filter/26.2.0.20261220/) (2026-12-20)
 
 * add support for callable queryset getter ([#16453](https://github.com/python/typeshed/pull/16453))

@@ -1,3 +1,13 @@
+## [7.37.0.20261227](https://pypi.org/project/types-protobuf/7.37.0.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
+* Remove flake8-pyi `Y015` linter rule ([#17443](https://github.com/python/typeshed/pull/17443))
+
+    Co-authored-by: pre-commit-ci[bot] <66853113+pre-commit-ci[bot]@users.noreply.github.com>
+
 ## [7.37.0.20261223](https://pypi.org/project/types-protobuf/7.37.0.20261223/) (2026-12-23)
 
 * Replace FloatInt with float | int ([#17286](https://github.com/python/typeshed/pull/17286))

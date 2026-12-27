@@ -1,3 +1,9 @@
+## [3.4.0.20261227](https://pypi.org/project/types-python-crontab/3.4.0.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
 ## [3.4.0.20261226](https://pypi.org/project/types-python-crontab/3.4.0.20261226/) (2026-12-26)
 
 * Fix iteration over cron logs ([#17366](https://github.com/python/typeshed/pull/17366))

@@ -1,3 +1,9 @@
+## [0.2.16.20261227](https://pypi.org/project/types-pyaudio/0.2.16.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
 ## [0.2.16.20261216](https://pypi.org/project/types-pyaudio/0.2.16.20261216/) (2026-12-16)
 
 * Replace FloatInt with float ([#17133](https://github.com/python/typeshed/pull/17133))

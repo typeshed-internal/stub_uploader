@@ -1,3 +1,9 @@
+## [4.70.0.20261227](https://pypi.org/project/types-tqdm/4.70.0.20261227/) (2026-12-27)
+
+* Accept any postfix value, as documented ([#17448](https://github.com/python/typeshed/pull/17448))
+
+    Co-authored-by: barust-a <22856662+barust-a@users.noreply.github.com>
+
 ## [4.70.0.20261226](https://pypi.org/project/types-tqdm/4.70.0.20261226/) (2026-12-26)
 
 * Correct the increment type for tqdm.update() ([#16937](https://github.com/python/typeshed/pull/16937))

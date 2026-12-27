@@ -1,3 +1,28 @@
+## [2026.12.28.20261227](https://pypi.org/project/types-regex/2026.12.28.20261227/) (2026-12-27)
+
+* Bump regex to 2026.12.28 ([#17511](https://github.com/python/typeshed/pull/17511))
+
+    Release: https://pypi.org/pypi/regex/2026.12.28 \
+    Homepage: https://github.com/mrabarnett/mrab-regex \
+    Repository: https://github.com/mrabarnett/mrab-regex \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/regex \
+    Diff: https://github.com/mrabarnett/mrab-regex/compare/2026.12.25...2026.12.28
+
+    Stubsabot analysis of the diff between the two releases:
+     - 1 public Python file has been added: `tools/pgo_training.py`.
+     - 0 files included in typeshed's stubs have been deleted.
+     - 2 files included in typeshed's stubs have been modified or renamed: `regex/_main.py`, `regex/_regex_core.py`.
+     - Total lines of Python code added: 508.
+     - Total lines of Python code deleted: 5.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
+* Replace FloatInt with float | int ([#17467](https://github.com/python/typeshed/pull/17467))
+
 ## [2026.12.25.20261226](https://pypi.org/project/types-regex/2026.12.25.20261226/) (2026-12-26)
 
 * Bump regex to 2026.12.25 ([#17488](https://github.com/python/typeshed/pull/17488))

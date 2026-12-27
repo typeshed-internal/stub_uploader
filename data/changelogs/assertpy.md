@@ -1,3 +1,9 @@
+## [1.1.0.20261227](https://pypi.org/project/types-assertpy/1.1.0.20261227/) (2026-12-27)
+
+* Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))
+
+    Enforce flake8-pyi `Y070`
+
 ## [1.1.0.20261102](https://pypi.org/project/types-assertpy/1.1.0.20261102/) (2026-11-02)
 
 * Mark assertpy as obsolete since 2.35.0 ([#16673](https://github.com/python/typeshed/pull/16673))
