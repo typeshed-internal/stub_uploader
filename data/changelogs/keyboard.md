@@ -1,3 +1,11 @@
+## [0.13.2.20261228](https://pypi.org/project/types-keyboard/0.13.2.20261228/) (2026-12-28)
+
+* Allowlist `keyboard.__main__` ([#17518](https://github.com/python/typeshed/pull/17518))
+
+    The `keyboard.__main__` module is intended to be executed directly rather than imported as part of the library's public API. Therefore, providing type stubs for this module is unnecessary.
+
+    Additionally, using the `keyboard` library on Linux requires membership in a specific system group.
+
 ## [0.13.2.20261205](https://pypi.org/project/types-keyboard/0.13.2.20261205/) (2026-12-05)
 
 * Replace FloatInt with proper types ([#17002](https://github.com/python/typeshed/pull/17002))
