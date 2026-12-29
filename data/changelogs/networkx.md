@@ -1,3 +1,7 @@
+## [3.7.0.20261229](https://pypi.org/project/types-networkx/3.7.0.20261229/) (2026-12-29)
+
+* Allow `weight=None` when converting a graph to an array ([#17544](https://github.com/python/typeshed/pull/17544))
+
 ## [3.7.0.20261227](https://pypi.org/project/types-networkx/3.7.0.20261227/) (2026-12-27)
 
 * Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))

@@ -1,3 +1,24 @@
+## [6.0.12.20261229](https://pypi.org/project/types-PyYAML/6.0.12.20261229/) (2026-12-29)
+
+* Type the elements yielded by construct_yaml_set as hashable keys ([#17521](https://github.com/python/typeshed/pull/17521))
+
+* Type the anchor bookkeeping in Composer and Serializer ([#17540](https://github.com/python/typeshed/pull/17540))
+
+    Composer.compose_scalar_node and friends receive the anchor name of the
+    event (str | None) and store the new node in Composer.anchors under it;
+    the stub typed the argument as the anchors dict itself.
+
+    Serializer.anchors maps each node to its generated anchor or None,
+    serialized_nodes records the nodes already emitted, and the use_*
+    attributes hold the constructor arguments, which now carry the same
+    types as in BaseDumper.
+
+* Allow Mark.pointer to be None ([#17541](https://github.com/python/typeshed/pull/17541))
+
+    Reader.get_mark() builds its marks with buffer=None and pointer=None
+    when it reads from a stream, so a problem_mark raised while loading a
+    file has no pointer.
+
 ## [6.0.12.20261226](https://pypi.org/project/types-PyYAML/6.0.12.20261226/) (2026-12-26)
 
 * Support fallback representers registered with None ([#17369](https://github.com/python/typeshed/pull/17369))

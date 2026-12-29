@@ -1,3 +1,7 @@
+## [84.2.0.20261229](https://pypi.org/project/types-setuptools/84.2.0.20261229/) (2026-12-29)
+
+* Replace FloatInt with float | int ([#17468](https://github.com/python/typeshed/pull/17468))
+
 ## [84.2.0.20261204](https://pypi.org/project/types-setuptools/84.2.0.20261204/) (2026-12-04)
 
 * Replace all `FloatInt` arguments that have an `int` default ([#16964](https://github.com/python/typeshed/pull/16964))

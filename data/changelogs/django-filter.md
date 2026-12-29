@@ -1,3 +1,7 @@
+## [26.2.0.20261229](https://pypi.org/project/types-django-filter/26.2.0.20261229/) (2026-12-29)
+
+* Fix return types of the model field helpers ([#17391](https://github.com/python/typeshed/pull/17391))
+
 ## [26.2.0.20261227](https://pypi.org/project/types-django-filter/26.2.0.20261227/) (2026-12-27)
 
 * Enforce new flake8-pyi rules for `Final` ([#17504](https://github.com/python/typeshed/pull/17504))

@@ -1,3 +1,15 @@
+## [5.1.3.20261229](https://pypi.org/project/types-reportlab/5.1.3.20261229/) (2026-12-29)
+
+* Resolve TODO ([#17536](https://github.com/python/typeshed/pull/17536))
+
+* Allow per-corner radii in Canvas.roundRect ([#17506](https://github.com/python/typeshed/pull/17506))
+
+* support `Collection[int]` in `Table.repeatRows` ([#17516](https://github.com/python/typeshed/pull/17516))
+
+* Fix keyword arguments of `Rect` ([#17539](https://github.com/python/typeshed/pull/17539))
+
+* Accept `ListItem` in `ListFlowable` ([#17545](https://github.com/python/typeshed/pull/17545))
+
 ## [5.1.3.20261226](https://pypi.org/project/types-reportlab/5.1.3.20261226/) (2026-12-26)
 
 * Resolve the TODO for `ShadowStyle.dx` and `ShadowStyle.dy` ([#17396](https://github.com/python/typeshed/pull/17396))

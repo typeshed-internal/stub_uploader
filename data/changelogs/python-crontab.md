@@ -1,3 +1,7 @@
+## [3.4.0.20261229](https://pypi.org/project/types-python-crontab/3.4.0.20261229/) (2026-12-29)
+
+* Fix return types of the job-running methods ([#17316](https://github.com/python/typeshed/pull/17316))
+
 ## [3.4.0.20261227](https://pypi.org/project/types-python-crontab/3.4.0.20261227/) (2026-12-27)
 
 * Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))

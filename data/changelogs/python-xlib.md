@@ -1,3 +1,7 @@
+## [0.33.0.20261229](https://pypi.org/project/types-python-xlib/0.33.0.20261229/) (2026-12-29)
+
+* Replace `bytes` with `list[int]` in `query_keymap` ([#17507](https://github.com/python/typeshed/pull/17507))
+
 ## [0.33.0.20261206](https://pypi.org/project/types-python-xlib/0.33.0.20261206/) (2026-12-06)
 
 * Replace FloatInt with float | int ([#17003](https://github.com/python/typeshed/pull/17003))

@@ -1,3 +1,7 @@
+## [6.4.0.20261229](https://pypi.org/project/types-bleach/6.4.0.20261229/) (2026-12-29)
+
+* Allow linkify callbacks to drop links ([#17278](https://github.com/python/typeshed/pull/17278))
+
 ## [6.4.0.20261226](https://pypi.org/project/types-bleach/6.4.0.20261226/) (2026-12-26)
 
 * Correct html5lib shim types ([#17441](https://github.com/python/typeshed/pull/17441))

@@ -1,3 +1,10 @@
+## [7.2.0.20261229](https://pypi.org/project/types-docker/7.2.0.20261229/) (2026-12-29)
+
+* TaskTemplate resources, restart_policy and placement can be None ([#17542](https://github.com/python/typeshed/pull/17542))
+
+    TaskTemplate only stores these options when they are passed, and the
+    properties read them back with dict.get().
+
 ## [7.2.0.20261219](https://pypi.org/project/types-docker/7.2.0.20261219/) (2026-12-19)
 
 * Run stubtest on docker.transport.sshconn ([#17236](https://github.com/python/typeshed/pull/17236))

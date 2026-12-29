@@ -1,3 +1,7 @@
+## [0.15.0.20261229](https://pypi.org/project/types-pep8-naming/0.15.0.20261229/) (2026-12-29)
+
+* Fix type of `METHOD_CONTAINER_NODES` ([#17533](https://github.com/python/typeshed/pull/17533))
+
 ## 0.15.0.20260408 (2026-04-08)
 
 Use dashes instead of underscores for METADATA.toml field names ([#15614](https://github.com/python/typeshed/pull/15614))

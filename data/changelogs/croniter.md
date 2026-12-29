@@ -1,3 +1,7 @@
+## [8.0.1.20261229](https://pypi.org/project/types-croniter/8.0.1.20261229/) (2026-12-29)
+
+* Replace FloatInt with float | int ([#17470](https://github.com/python/typeshed/pull/17470))
+
 ## [8.0.1.20261223](https://pypi.org/project/types-croniter/8.0.1.20261223/) (2026-12-23)
 
 * Require a datetime for croniter.match ([#17259](https://github.com/python/typeshed/pull/17259))

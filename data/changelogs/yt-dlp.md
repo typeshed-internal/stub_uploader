@@ -1,3 +1,7 @@
+## [2026.12.12.20261229](https://pypi.org/project/types-yt-dlp/2026.12.12.20261229/) (2026-12-29)
+
+* Expose postprocessor and utils from the package ([#17401](https://github.com/python/typeshed/pull/17401))
+
 ## [2026.12.12.20261227](https://pypi.org/project/types-yt-dlp/2026.12.12.20261227/) (2026-12-27)
 
 * Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))

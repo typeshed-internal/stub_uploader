@@ -1,3 +1,13 @@
+## [0.23.2.20261229](https://pypi.org/project/types-docutils/0.23.2.20261229/) (2026-12-29)
+
+* Update outdated `Any trick` documentation link ([#17517](https://github.com/python/typeshed/pull/17517))
+
+* Fix return type of LaTeXTranslator.pop_output_collector ([#17495](https://github.com/python/typeshed/pull/17495))
+
+* Replace FloatInt with float | int ([#17474](https://github.com/python/typeshed/pull/17474))
+
+* Replace `FloatInt` with `float` ([#17548](https://github.com/python/typeshed/pull/17548))
+
 ## [0.23.2.20261219](https://pypi.org/project/types-docutils/0.23.2.20261219/) (2026-12-19)
 
 * Bump docutils to 0.23.2 ([#17230](https://github.com/python/typeshed/pull/17230))

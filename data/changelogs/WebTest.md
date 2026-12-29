@@ -1,3 +1,7 @@
+## [3.0.0.20261229](https://pypi.org/project/types-WebTest/3.0.0.20261229/) (2026-12-29)
+
+* Accept bytes in TestResponse.__contains__ and mustcontain ([#17494](https://github.com/python/typeshed/pull/17494))
+
 ## [3.0.0.20261204](https://pypi.org/project/types-WebTest/3.0.0.20261204/) (2026-12-04)
 
 * Field.value can return None ([#16948](https://github.com/python/typeshed/pull/16948))

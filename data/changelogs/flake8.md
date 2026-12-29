@@ -1,3 +1,7 @@
+## [7.5.0.20261229](https://pypi.org/project/types-flake8/7.5.0.20261229/) (2026-12-29)
+
+* Replace `FloatInt` with `float | int` ([#17546](https://github.com/python/typeshed/pull/17546))
+
 ## [7.5.0.20261226](https://pypi.org/project/types-flake8/7.5.0.20261226/) (2026-12-26)
 
 * Type FileProcessor attributes used by plugins ([#17340](https://github.com/python/typeshed/pull/17340))

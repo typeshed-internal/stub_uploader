@@ -1,3 +1,9 @@
+## [0.32.1.20261229](https://pypi.org/project/types-httplib2/0.32.1.20261229/) (2026-12-29)
+
+* Fix cache and redirect types ([#17503](https://github.com/python/typeshed/pull/17503))
+
+    Signed-off-by: Emmanuel Ferdman <emmanuelferdman@gmail.com>
+
 ## [0.32.1.20261216](https://pypi.org/project/types-httplib2/0.32.1.20261216/) (2026-12-16)
 
 * Replace FloatInt with proper types ([#17040](https://github.com/python/typeshed/pull/17040))

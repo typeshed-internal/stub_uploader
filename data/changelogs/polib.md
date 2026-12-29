@@ -1,3 +1,7 @@
+## [1.2.0.20261229](https://pypi.org/project/types-polib/1.2.0.20261229/) (2026-12-29)
+
+* Add default value for `default_encoding` ([#17529](https://github.com/python/typeshed/pull/17529))
+
 ## [1.2.0.20261223](https://pypi.org/project/types-polib/1.2.0.20261223/) (2026-12-23)
 
 * Allow setting POEntry.fuzzy ([#17308](https://github.com/python/typeshed/pull/17308))

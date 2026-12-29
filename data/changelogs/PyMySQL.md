@@ -1,3 +1,7 @@
+## [1.2.4.20261229](https://pypi.org/project/types-PyMySQL/1.2.4.20261229/) (2026-12-29)
+
+* Preserve the argument type returned by Cursor.callproc ([#17513](https://github.com/python/typeshed/pull/17513))
+
 ## [1.2.4.20261226](https://pypi.org/project/types-PyMySQL/1.2.4.20261226/) (2026-12-26)
 
 * add attrs ([#17395](https://github.com/python/typeshed/pull/17395))

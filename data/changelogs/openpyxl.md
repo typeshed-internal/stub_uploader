@@ -1,3 +1,15 @@
+## [3.1.5.20261229](https://pypi.org/project/types-openpyxl/3.1.5.20261229/) (2026-12-29)
+
+* Type standard and custom workbook properties ([#17532](https://github.com/python/typeshed/pull/17532))
+
+* Annotate number, percentage and time inference helpers ([#17514](https://github.com/python/typeshed/pull/17514))
+
+* Type formula translation and expose the origin coordinates ([#17515](https://github.com/python/typeshed/pull/17515))
+
+* Include the workbook key in DefinedNameList.by_sheet() ([#17530](https://github.com/python/typeshed/pull/17530))
+
+* Type worksheet formula references and array formula text ([#17543](https://github.com/python/typeshed/pull/17543))
+
 ## [3.1.5.20261227](https://pypi.org/project/types-openpyxl/3.1.5.20261227/) (2026-12-27)
 
 * Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))

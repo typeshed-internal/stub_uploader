@@ -1,3 +1,7 @@
+## [1.8.0.20261229](https://pypi.org/project/types-fanstatic/1.8.0.20261229/) (2026-12-29)
+
+* Accept compiler and minifier names in Resource and Library ([#17385](https://github.com/python/typeshed/pull/17385))
+
 ## [1.8.0.20261216](https://pypi.org/project/types-fanstatic/1.8.0.20261216/) (2026-12-16)
 
 * Bump fanstatic to 1.8.* ([#16414](https://github.com/python/typeshed/pull/16414))

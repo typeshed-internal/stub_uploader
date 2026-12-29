@@ -1,3 +1,7 @@
+## [2.2.0.20261229](https://pypi.org/project/types-shapely/2.2.0.20261229/) (2026-12-29)
+
+* Fix return type of `BaseGeometry.buffer` ([#17502](https://github.com/python/typeshed/pull/17502))
+
 ## [2.2.0.20261224](https://pypi.org/project/types-shapely/2.2.0.20261224/) (2026-12-24)
 
 * Add shape-specific BaseGeometry overloads ([#17261](https://github.com/python/typeshed/pull/17261))

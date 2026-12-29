@@ -1,3 +1,7 @@
+## [3.11.5.20261229](https://pypi.org/project/types-Markdown/3.11.5.20261229/) (2026-12-29)
+
+* bump to `3.11.5` ([#17453](https://github.com/python/typeshed/pull/17453))
+
 ## [3.11.4.20261223](https://pypi.org/project/types-Markdown/3.11.4.20261223/) (2026-12-23)
 
 * Type the metadata collected by the meta extension ([#17325](https://github.com/python/typeshed/pull/17325))

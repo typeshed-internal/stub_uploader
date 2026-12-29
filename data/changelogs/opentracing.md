@@ -1,3 +1,7 @@
+## [2.4.10.20261229](https://pypi.org/project/types-opentracing/2.4.10.20261229/) (2026-12-29)
+
+* Replace FloatInt with float | int ([#17510](https://github.com/python/typeshed/pull/17510))
+
 ## [2.4.10.20261122](https://pypi.org/project/types-opentracing/2.4.10.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

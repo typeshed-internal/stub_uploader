@@ -1,3 +1,7 @@
+## [0.28.0.20261229](https://pypi.org/project/types-pyxdg/0.28.0.20261229/) (2026-12-29)
+
+* Fix icon theme parameters and optional MIME results ([#17362](https://github.com/python/typeshed/pull/17362))
+
 ## [0.28.0.20261223](https://pypi.org/project/types-pyxdg/0.28.0.20261223/) (2026-12-23)
 
 * Replace FloatInt with float ([#17333](https://github.com/python/typeshed/pull/17333))
