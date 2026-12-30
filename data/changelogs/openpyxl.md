@@ -1,3 +1,7 @@
+## [3.1.5.20261230](https://pypi.org/project/types-openpyxl/3.1.5.20261230/) (2026-12-30)
+
+* Type comment authors and preserve the subclass on copy ([#17557](https://github.com/python/typeshed/pull/17557))
+
 ## [3.1.5.20261229](https://pypi.org/project/types-openpyxl/3.1.5.20261229/) (2026-12-29)
 
 * Type standard and custom workbook properties ([#17532](https://github.com/python/typeshed/pull/17532))

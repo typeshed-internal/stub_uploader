@@ -1,3 +1,9 @@
+## [1.1.0.20261230](https://pypi.org/project/types-jmespath/1.1.0.20261230/) (2026-12-30)
+
+* Narrow lexer token values by token type ([#17260](https://github.com/python/typeshed/pull/17260))
+
+* Match AST nodes to parser and interpreter inputs ([#17371](https://github.com/python/typeshed/pull/17371))
+
 ## [1.1.0.20260724](https://pypi.org/project/types-jmespath/1.1.0.20260724/) (2026-07-24)
 
 * Replace `NoReturn` with `Never` ([#16079](https://github.com/python/typeshed/pull/16079))

@@ -1,3 +1,9 @@
+## [6.0.12.20261230](https://pypi.org/project/types-PyYAML/6.0.12.20261230/) (2026-12-30)
+
+* Type scanner token values and source marks ([#17281](https://github.com/python/typeshed/pull/17281))
+
+* Type BaseResolver ([#17552](https://github.com/python/typeshed/pull/17552))
+
 ## [6.0.12.20261229](https://pypi.org/project/types-PyYAML/6.0.12.20261229/) (2026-12-29)
 
 * Type the elements yielded by construct_yaml_set as hashable keys ([#17521](https://github.com/python/typeshed/pull/17521))

@@ -1,3 +1,7 @@
+## [1.1.1.20261230](https://pypi.org/project/types-xmltodict/1.1.1.20261230/) (2026-12-30)
+
+* Accept nested elements in streaming item callbacks ([#17320](https://github.com/python/typeshed/pull/17320))
+
 ## [1.1.1.20261226](https://pypi.org/project/types-xmltodict/1.1.1.20261226/) (2026-12-26)
 
 * Add the bytes_errors argument of unparse ([#17335](https://github.com/python/typeshed/pull/17335))

@@ -1,3 +1,7 @@
+## [2.7.0.20261230](https://pypi.org/project/types-google-cloud-ndb/2.7.0.20261230/) (2026-12-30)
+
+* Replace FloatInt with float | int ([#17476](https://github.com/python/typeshed/pull/17476))
+
 ## [2.7.0.20261226](https://pypi.org/project/types-google-cloud-ndb/2.7.0.20261226/) (2026-12-26)
 
 * Fix return type of Options.items ([#17365](https://github.com/python/typeshed/pull/17365))

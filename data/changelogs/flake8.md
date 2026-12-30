@@ -1,3 +1,7 @@
+## [7.5.0.20261230](https://pypi.org/project/types-flake8/7.5.0.20261230/) (2026-12-30)
+
+* Annotate formatter attributes ([#17568](https://github.com/python/typeshed/pull/17568))
+
 ## [7.5.0.20261229](https://pypi.org/project/types-flake8/7.5.0.20261229/) (2026-12-29)
 
 * Replace `FloatInt` with `float | int` ([#17546](https://github.com/python/typeshed/pull/17546))

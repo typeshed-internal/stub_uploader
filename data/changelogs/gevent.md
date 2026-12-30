@@ -1,3 +1,11 @@
+## [26.9.0.20261230](https://pypi.org/project/types-gevent/26.9.0.20261230/) (2026-12-30)
+
+* Type DatagramServer payloads as bytes ([#17492](https://github.com/python/typeshed/pull/17492))
+
+    DatagramServer.do_read() returns the data and address from recvfrom() when a datagram is available.
+
+    https://github.com/gevent/gevent/blob/26.9.0/src/gevent/server.py#L241-L248
+
 ## [26.9.0.20261226](https://pypi.org/project/types-gevent/26.9.0.20261226/) (2026-12-26)
 
 * Allow None in return types of do_read and monitor_blocking ([#17485](https://github.com/python/typeshed/pull/17485))

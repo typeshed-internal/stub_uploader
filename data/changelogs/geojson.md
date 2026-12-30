@@ -1,3 +1,11 @@
+## [3.3.0.20261230](https://pypi.org/project/types-geojson/3.3.0.20261230/) (2026-12-30)
+
+* Preserve FeatureCollection element types and support slicing ([#17375](https://github.com/python/typeshed/pull/17375))
+
+* specify default value for `DEFAULT_PRECISION` ([#17559](https://github.com/python/typeshed/pull/17559))
+
+* Replace `FloatInt` with `float | int` ([#17563](https://github.com/python/typeshed/pull/17563))
+
 ## [3.3.0.20261122](https://pypi.org/project/types-geojson/3.3.0.20261122/) (2026-11-22)
 
 * Replace float with FloatInt ([#16789](https://github.com/python/typeshed/pull/16789))

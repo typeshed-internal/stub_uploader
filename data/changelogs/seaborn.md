@@ -1,3 +1,9 @@
+## [0.13.2.20261230](https://pypi.org/project/types-seaborn/0.13.2.20261230/) (2026-12-30)
+
+* Return Colormap from mpl_palette(as_cmap=True) ([#17501](https://github.com/python/typeshed/pull/17501))
+
+* Accept a list of markers in `lmplot` and a float `dodge` in `pointplot` ([#17420](https://github.com/python/typeshed/pull/17420))
+
 ## [0.13.2.20261217](https://pypi.org/project/types-seaborn/0.13.2.20261217/) (2026-12-17)
 
 * Accept a `Colormap` palette in categorical plots ([#16590](https://github.com/python/typeshed/pull/16590))

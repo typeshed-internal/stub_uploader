@@ -1,3 +1,7 @@
+## [4.26.0.20261230](https://pypi.org/project/types-jsonschema/4.26.0.20261230/) (2026-12-30)
+
+* Account for None validators on false schemas ([#17558](https://github.com/python/typeshed/pull/17558))
+
 ## [4.26.0.20261224](https://pypi.org/project/types-jsonschema/4.26.0.20261224/) (2026-12-24)
 
 * Enforce order of `float | int` ([#17378](https://github.com/python/typeshed/pull/17378))

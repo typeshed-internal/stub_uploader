@@ -1,3 +1,7 @@
+## [5.7.0.20261230](https://pypi.org/project/types-Flask-SocketIO/5.7.0.20261230/) (2026-12-30)
+
+* Fix return type of Namespace.emit and complete namespace annotations ([#17350](https://github.com/python/typeshed/pull/17350))
+
 ## [5.7.0.20261220](https://pypi.org/project/types-Flask-SocketIO/5.7.0.20261220/) (2026-12-20)
 
 * Replace Incomplete in handler, callback and test client annotations ([#17083](https://github.com/python/typeshed/pull/17083))

@@ -1,3 +1,7 @@
+## [2.9.13.20261230](https://pypi.org/project/types-ldap3/2.9.13.20261230/) (2026-12-30)
+
+* Distinguish reader and writer entries in LDAP cursors ([#17426](https://github.com/python/typeshed/pull/17426))
+
 ## [2.9.13.20261226](https://pypi.org/project/types-ldap3/2.9.13.20261226/) (2026-12-26)
 
 * Replace FloatInt with float | int ([#17440](https://github.com/python/typeshed/pull/17440))

@@ -1,3 +1,7 @@
+## [26.2.0.20261230](https://pypi.org/project/types-boltons/26.2.0.20261230/) (2026-12-30)
+
+* Preserve text and byte types through spooled file operations ([#17418](https://github.com/python/typeshed/pull/17418))
+
 ## [26.2.0.20261226](https://pypi.org/project/types-boltons/26.2.0.20261226/) (2026-12-26)
 
 * Fix the return type of unwrap_text when ending is None ([#17389](https://github.com/python/typeshed/pull/17389))

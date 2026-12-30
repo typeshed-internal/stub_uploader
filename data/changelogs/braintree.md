@@ -1,3 +1,7 @@
+## [4.48.0.20261230](https://pypi.org/project/types-braintree/4.48.0.20261230/) (2026-12-30)
+
+* Preserve resource types through search result iteration and first ([#17425](https://github.com/python/typeshed/pull/17425))
+
 ## [4.48.0.20261217](https://pypi.org/project/types-braintree/4.48.0.20261217/) (2026-12-17)
 
 * Bump braintree to 4.48.* ([#16571](https://github.com/python/typeshed/pull/16571))

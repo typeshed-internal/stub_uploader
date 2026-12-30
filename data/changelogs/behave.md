@@ -1,3 +1,7 @@
+## [1.3.0.20261230](https://pypi.org/project/types-behave/1.3.0.20261230/) (2026-12-30)
+
+* Add Tag and Text to behave.model ([#17295](https://github.com/python/typeshed/pull/17295))
+
 ## [1.3.0.20261217](https://pypi.org/project/types-behave/1.3.0.20261217/) (2026-12-17)
 
 * Complete the public API of behave.fixture ([#17170](https://github.com/python/typeshed/pull/17170))

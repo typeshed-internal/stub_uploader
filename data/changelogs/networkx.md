@@ -1,3 +1,9 @@
+## [3.7.0.20261230](https://pypi.org/project/types-networkx/3.7.0.20261230/) (2026-12-30)
+
+* Accept dict-of-lists adjacency in Graph constructors ([#17405](https://github.com/python/typeshed/pull/17405))
+
+* Accept a list of node shapes in draw_networkx_nodes ([#17493](https://github.com/python/typeshed/pull/17493))
+
 ## [3.7.0.20261229](https://pypi.org/project/types-networkx/3.7.0.20261229/) (2026-12-29)
 
 * Allow `weight=None` when converting a graph to an array ([#17544](https://github.com/python/typeshed/pull/17544))

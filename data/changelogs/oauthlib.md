@@ -1,3 +1,9 @@
+## [4.0.1.20261230](https://pypi.org/project/types-oauthlib/4.0.1.20261230/) (2026-12-30)
+
+* Fix token type, `filter_oauth_params` and `token_types` ([#17478](https://github.com/python/typeshed/pull/17478))
+
+* Preserve values in CaseInsensitiveDict lookups and updates ([#17381](https://github.com/python/typeshed/pull/17381))
+
 ## [4.0.1.20261226](https://pypi.org/project/types-oauthlib/4.0.1.20261226/) (2026-12-26)
 
 * Annotate oauth1.rfc5849 errors and base endpoints ([#17416](https://github.com/python/typeshed/pull/17416))
