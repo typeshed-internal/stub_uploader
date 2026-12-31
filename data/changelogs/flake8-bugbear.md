@@ -1,3 +1,7 @@
+## [26.12.29.20261231](https://pypi.org/project/types-flake8-bugbear/26.12.29.20261231/) (2026-12-31)
+
+* Bump flake8-bugbear to 26.12.29 ([#17297](https://github.com/python/typeshed/pull/17297))
+
 ## [26.12.18.20261230](https://pypi.org/project/types-flake8-bugbear/26.12.18.20261230/) (2026-12-30)
 
 * Fix type of `EAGER_COMPREHENSION_NODES` ([#17567](https://github.com/python/typeshed/pull/17567))
