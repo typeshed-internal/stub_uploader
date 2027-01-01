@@ -28,8 +28,16 @@
   "minimumReleaseAge": "7 days",
   // Vulnerability alerts bypass Renovate's routine update schedule and release delay.
   "schedule": ["every 3 months on the first day of the month"],
+  // Explicitly enable `vulnerabilityAlerts` so the rule below that disables
+  // separate PRs for routine Python updates still allows security fixes.
+  "vulnerabilityAlerts": {
+    "enabled": true
+  },
+  "osvVulnerabilityAlerts": true,
   "lockFileMaintenance": {
     "enabled": true,
+    "commitMessageAction": "Update",
+    "commitMessageTopic": "Python dependencies in uv.lock",
     "schedule": ["every 3 months on the first day of the month"]
   },
   "packageRules": [
@@ -49,6 +57,15 @@
     {
       "groupName": "Python dependencies",
       "matchManagers": ["pep621"]
+    },
+    {
+      // Skip separate PRs for routine Python updates already covered by the
+      // quarterly uv.lock refresh. Lock file maintenance has no package name,
+      // so `matchPackageNames` excludes it even with a wildcard. Explicitly
+      // enabling `vulnerabilityAlerts` lets security fixes override this rule.
+      "matchManagers": ["pep621"],
+      "matchPackageNames": ["*"],
+      "enabled": false
     }
   ]
 }
