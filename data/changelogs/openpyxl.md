@@ -1,3 +1,7 @@
+## [3.1.5.20270101](https://pypi.org/project/types-openpyxl/3.1.5.20270101/) (2027-01-01)
+
+* Use `float | int` instead of `int | float` ([#17618](https://github.com/python/typeshed/pull/17618))
+
 ## [3.1.5.20261230](https://pypi.org/project/types-openpyxl/3.1.5.20261230/) (2026-12-30)
 
 * Type comment authors and preserve the subclass on copy ([#17557](https://github.com/python/typeshed/pull/17557))

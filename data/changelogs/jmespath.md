@@ -1,3 +1,7 @@
+## [1.1.0.20270101](https://pypi.org/project/types-jmespath/1.1.0.20270101/) (2027-01-01)
+
+* Use `float | int` instead of `int | float` ([#17618](https://github.com/python/typeshed/pull/17618))
+
 ## [1.1.0.20261230](https://pypi.org/project/types-jmespath/1.1.0.20261230/) (2026-12-30)
 
 * Narrow lexer token values by token type ([#17260](https://github.com/python/typeshed/pull/17260))

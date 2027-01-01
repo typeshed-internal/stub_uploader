@@ -1,3 +1,44 @@
+## [3.7.0.20270101](https://pypi.org/project/types-networkx/3.7.0.20270101/) (2027-01-01)
+
+* Float: change return types to float | int ([#17574](https://github.com/python/typeshed/pull/17574))
+
+    * [networkx] Include integer results in path lengths and graph metrics
+
+    Path lengths preserve integer weights, including distances returned in
+    mappings, tuples and generators. Several metrics also return integer
+    zero for degenerate graphs. Update the existing overload assertions
+    to reflect the distance types.
+
+    https://github.com/networkx/networkx/blob/networkx-3.7/networkx/algorithms/shortest_paths/weighted.py#L245-L250
+    https://github.com/networkx/networkx/blob/networkx-3.7/networkx/algorithms/efficiency_measures.py#L54-L58
+    https://github.com/networkx/networkx/blob/networkx-3.7/networkx/algorithms/cluster.py#L536-L539
+
+    * Include integer results in colorsys, turtle, random, sched and asyncio
+
+    Preserve integer coordinates, color components and deadlines. Random.triangular returns low for equal bounds with an explicit mode. A scheduler using an integer clock can return an integer delay.
+
+    https://github.com/python/cpython/blob/3.13/Lib/colorsys.py#L99-L165
+    https://github.com/python/cpython/blob/3.13/Lib/turtle.py#L1693
+    https://github.com/python/cpython/blob/3.13/Lib/turtle.py#L2813
+    https://github.com/python/cpython/blob/3.13/Lib/random.py#L509
+    https://github.com/python/cpython/blob/3.13/Lib/sched.py#L103
+    https://github.com/python/cpython/blob/3.13/Lib/asyncio/timeouts.py#L47
+
+    * [reportlab] Include integer color components, coordinates and font metrics
+
+    Checked with ReportLab 5.1.3, including unscaled Helvetica metrics and text objects initialized with integer coordinates.
+
+    https://github.com/MrBitBucket/reportlab-mirror/blob/master/src/reportlab/lib/colors.py#L96
+    https://github.com/MrBitBucket/reportlab-mirror/blob/master/src/reportlab/lib/pagesizes.py#L70
+    https://github.com/MrBitBucket/reportlab-mirror/blob/master/src/reportlab/pdfbase/pdfmetrics.py#L753
+    https://github.com/MrBitBucket/reportlab-mirror/blob/master/src/reportlab/pdfgen/textobject.py#L460
+
+    * [pika] Allow blocked_connection_timeout to return an integer
+
+    The setter stores the original value. The socket and stack timeout setters explicitly convert to float.
+
+    https://github.com/pika/pika/blob/1.4.4/pika/connection.py#L178
+
 ## [3.7.0.20261230](https://pypi.org/project/types-networkx/3.7.0.20261230/) (2026-12-30)
 
 * Accept dict-of-lists adjacency in Graph constructors ([#17405](https://github.com/python/typeshed/pull/17405))
