@@ -1,3 +1,7 @@
+## [2.22.0.20270102](https://pypi.org/project/types-tensorflow/2.22.0.20270102/) (2027-01-02)
+
+* Keep NumPy below 2.6 for TensorFlow and tqdm stubtest ([#17621](https://github.com/python/typeshed/pull/17621))
+
 ## [2.22.0.20261227](https://pypi.org/project/types-tensorflow/2.22.0.20261227/) (2026-12-27)
 
 * Use `float | int` instead of `int | float` ([#17499](https://github.com/python/typeshed/pull/17499))

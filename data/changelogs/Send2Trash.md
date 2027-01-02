@@ -1,3 +1,26 @@
+## [2.3.0.20270102](https://pypi.org/project/types-Send2Trash/2.3.0.20270102/) (2027-01-02)
+
+* Bump Send2Trash to 2.3.* ([#17642](https://github.com/python/typeshed/pull/17642))
+
+    Release: https://pypi.org/pypi/Send2Trash/2.3.0 \
+    Homepage: https://github.com/arsenetar/send2trash \
+    Repository: https://github.com/arsenetar/send2trash \
+    Typeshed stubs: https://github.com/python/typeshed/tree/main/stubs/Send2Trash \
+    Diff: https://github.com/arsenetar/send2trash/compare/2.2.0...2.3.0
+
+    Stubsabot analysis of the diff between the two releases:
+     - 0 public Python files have been added.
+     - 0 files included in typeshed's stubs have been deleted.
+     - 2 files included in typeshed's stubs have been modified or renamed: `send2trash/__main__.py`, `send2trash/util.py`.
+     - Total lines of Python code added: 1245.
+     - Total lines of Python code deleted: 78.
+
+    If stubtest fails for this PR:
+    - Leave this PR open (as a reminder, and to prevent stubsabot from opening another PR)
+    - Fix stubtest failures in another PR, then close this PR
+
+    Co-authored-by: stubsabot <>
+
 ## [2.2.0.20261216](https://pypi.org/project/types-Send2Trash/2.2.0.20261216/) (2026-12-16)
 
 * Accept iterables of paths ([#17162](https://github.com/python/typeshed/pull/17162))

@@ -1,3 +1,9 @@
+## [2027.1.1.20270102](https://pypi.org/project/types-regex/2027.1.1.20270102/) (2027-01-02)
+
+* Bump regex to 2027.1.1 ([#17576](https://github.com/python/typeshed/pull/17576))
+
+    Co-authored-by: stubsabot <>
+
 ## [2026.12.31.20261229](https://pypi.org/project/types-regex/2026.12.31.20261229/) (2026-12-29)
 
 * Bump regex to 2026.12.31 ([#17554](https://github.com/python/typeshed/pull/17554))

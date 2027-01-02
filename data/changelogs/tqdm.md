@@ -1,3 +1,7 @@
+## [4.70.0.20270102](https://pypi.org/project/types-tqdm/4.70.0.20270102/) (2027-01-02)
+
+* Keep NumPy below 2.6 for TensorFlow and tqdm stubtest ([#17621](https://github.com/python/typeshed/pull/17621))
+
 ## [4.70.0.20261227](https://pypi.org/project/types-tqdm/4.70.0.20261227/) (2026-12-27)
 
 * Accept any postfix value, as documented ([#17448](https://github.com/python/typeshed/pull/17448))
