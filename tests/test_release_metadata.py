@@ -129,3 +129,27 @@ def test_pypi_error(project_data: dict[str, Any], release_error: bool) -> None:
     with patch("stub_uploader.metadata.pypi_get", side_effect=responses):
         with pytest.raises(InvalidRequires, match="got 503"):
             verify_external_req(Requirement("numpy"), "example", Specifier("==1.*"))
+
+
+def test_wildcard_version(project_data: dict[str, Any]) -> None:
+    metadata = Metadata("calendar-example", {"version": "*"}, set())
+    project_data["releases"].update(
+        {
+            "2026.10.3": [{"yanked": False}],
+            "2026.9.4": [{"yanked": False}],
+            "2026.11.0": [{"yanked": True}],
+            "2027.1rc1": [{"yanked": False}],
+        }
+    )
+    with patch(
+        "stub_uploader.metadata.pypi_get", return_value=response(project_data)
+    ) as get:
+        assert metadata.version_spec == Specifier("==2026.10.3")
+        reread = Metadata("calendar-example", {"version": "*"}, set())
+        assert reread.version_spec == metadata.version_spec
+    get.assert_called_once_with("https://pypi.org/pypi/calendar-example/json")
+
+
+def test_wildcard_without_upstream() -> None:
+    with pytest.raises(InvalidRequires, match="no upstream distribution"):
+        Metadata("gdb", {"version": "*"}, set()).version_spec

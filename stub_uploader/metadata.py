@@ -16,7 +16,7 @@ from typing import Any, LiteralString
 
 import requests
 from packaging.requirements import Requirement
-from packaging.specifiers import InvalidSpecifier, Specifier
+from packaging.specifiers import InvalidSpecifier, Specifier, SpecifierSet
 from packaging.version import InvalidVersion, Version
 
 from .const import (
@@ -100,6 +100,13 @@ class Metadata:
         # like a specifier, e.g. we allow it to contain wildcards.
         version = self.data["version"]
         assert isinstance(version, str)
+        if version == "*":
+            upstream = self.upstream_distribution
+            if upstream is None:
+                raise InvalidRequires(
+                    "There is no upstream distribution on PyPI for '*'"
+                )
+            return _wildcard_version_spec(upstream)
         if version[0].isdigit():
             version = f"=={version}"
         spec = Specifier(version)
@@ -415,11 +422,35 @@ def verify_external_req_stubs_require_its_runtime(
         )
 
 
+@functools.cache
+def _wildcard_version_spec(upstream: str) -> Specifier:
+    # Versioning and wheel generation read separate Metadata instances in one upload.
+    release = latest_upstream_release(Requirement(upstream), upstream, SpecifierSet())
+    return Specifier(f"=={release}")
+
+
 def get_upstream_release_metadata(
     req: Requirement, upstream_distribution: str, upstream_version_spec: Specifier
 ) -> dict[str, object]:
     """Fetch metadata for the latest supported, non-yanked upstream release."""
 
+    project_url = f"https://pypi.org/pypi/{upstream_distribution}"
+    release = urllib.parse.quote(
+        latest_upstream_release(req, upstream_distribution, upstream_version_spec),
+        safe="",
+    )
+    resp = pypi_get(f"{project_url}/{release}/json")
+    validate_pypi_response(resp, req)
+    data: object = resp.json()
+    assert isinstance(data, dict)
+    return data
+
+
+def latest_upstream_release(
+    req: Requirement,
+    upstream_distribution: str,
+    upstream_version_spec: Specifier | SpecifierSet,
+) -> str:
     project_url = f"https://pypi.org/pypi/{upstream_distribution}"
     resp = pypi_get(f"{project_url}/json")
     validate_pypi_response(resp, req)
@@ -442,12 +473,7 @@ def get_upstream_release_metadata(
             f"matches {upstream_version_spec}"
         )
 
-    release = urllib.parse.quote(max(candidates)[1], safe="")
-    resp = pypi_get(f"{project_url}/{release}/json")
-    validate_pypi_response(resp, req)
-    data: object = resp.json()
-    assert isinstance(data, dict)
-    return data
+    return max(candidates)[1]
 
 
 def runtime_in_upstream_requires(req: Requirement, data: dict[str, Any]) -> bool:
